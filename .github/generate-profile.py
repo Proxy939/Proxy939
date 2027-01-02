@@ -136,19 +136,19 @@ stats.append(label(650,268,'Primary language per original repo',15,muted))
 svg('stats',1040,291,stats)
 
 
-query = f"author:{login} is:pr is:merged is:public -user:{login}"
+query = f"author:{login} is:pr is:public -user:{login}"
 repositories = set()
 for page in range(1, 11):
     params = urlencode({"q": query, "per_page": 100, "page": page})
-    merged = github(f"search/issues?{params}")
-    if merged["incomplete_results"] or merged["total_count"] > 1000:
+    results = github(f"search/issues?{params}")
+    if results["incomplete_results"] or results["total_count"] > 1000:
         raise ValueError("GitHub returned incomplete open-source contribution results")
-    for pr in merged["items"]:
+    for pr in results["items"]:
         repository = pr["repository_url"].removeprefix("https://api.github.com/repos/")
         if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository):
             raise ValueError("Unexpected pull request repository")
         repositories.add(repository)
-    if page * 100 >= merged["total_count"]:
+    if page * 100 >= results["total_count"]:
         break
 
 names = sorted(repositories, key=str.casefold)
@@ -160,7 +160,7 @@ for index, name in enumerate(names):
     body.append(rect(50, y + 16, 10, 10, red))
     body.append(label(73, y + 27, name, min(22, int(1480 / len(name))), ink, True))
     body.append("</g>")
-svg("open-source", 1040, 72 + 52 * len(names), body, """.repo-row { animation:repo-pulse 4s ease-in-out infinite; }
+svg("oss-repositories", 1040, 72 + 52 * len(names), body, """.repo-row { animation:repo-pulse 4s ease-in-out infinite; }
 @keyframes repo-pulse {
     0%, 36%, 100% { opacity:1; transform:translateY(0); }
     18% { opacity:.8; transform:translateY(-2px); }
@@ -175,7 +175,7 @@ before, _ = content.split(start, 1)
 _, after = content.split(end, 1)
 alt = escape("Open-source contributions: " + ", ".join(names), quote=True)
 panel = (
-    '<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/open-source-static.svg">'
-    f'<img src="assets/open-source.svg" width="100%" alt="{alt}"></picture></p>'
+    '<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/oss-repositories-static.svg">'
+    f'<img src="assets/oss-repositories.svg" width="100%" alt="{alt}"></picture></p>'
 )
 readme.write_text(before + start + "\n" + panel + "\n" + end + after, encoding="utf-8")

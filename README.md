@@ -9,7 +9,7 @@
 <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-calendar-static.svg"><img src="assets/activity-calendar.svg" width="100%" alt="Contribution calendar with a sweeping block reveal and cycling colors, and current and longest streak totals."></picture></p>
 
 <!-- open-source:start -->
-<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/open-source-static.svg"><img src="assets/open-source.svg" width="100%" alt="Open-source contributions: om-shankhpal/Trade-Vault, srpadmanabhuni/agentest"></picture></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/oss-repositories-static.svg"><img src="assets/oss-repositories.svg" width="100%" alt="Open-source contributions: agentrail-co/software-factory, om-shankhpal/Trade-Vault, sh-ship-it/tomato, srpadmanabhuni/agentest, traceroot-ai/traceroot, trycua/cua, tryTejasAI/elip-plugin"></picture></p>
 <!-- open-source:end -->
 
 <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/theme/projects-static.svg"><img src="assets/theme/projects.svg" width="100%" alt="Projects"></picture></p>
