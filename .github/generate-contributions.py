@@ -57,21 +57,14 @@ svg = ['''<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="249" view
 <title id="title">GitHub contribution streak</title>
 <style>
 .tile { transform-box:fill-box; transform-origin:center; animation:reveal 6s both infinite; }
-.highlight { animation:streak 6s both infinite; }
 @keyframes reveal {
     0%, 100% { opacity:.04; transform:translateY(4px) scale(.32) }
     8% { opacity:1; transform:translateY(-2px) scale(1) }
     14%, 70% { opacity:1; transform:translateY(0) scale(1) }
     79% { opacity:.04; transform:translateY(3px) scale(.35) }
 }
-@keyframes streak {
-    0%, 100% { opacity:0 }
-    7%, 51% { opacity:.95 }
-    65% { opacity:0 }
-}
 @media(prefers-reduced-motion:reduce) {
-    .tile, .highlight { animation:none }
-    .highlight { opacity:.85 }
+    .tile { animation:none }
 }
 </style>
 <rect x=".5" y=".5" width="1039" height="248" rx="17" fill="#12090c" stroke="#482026"/>
@@ -87,7 +80,6 @@ if longest:
 
 month = None
 label_week = -4
-longest = set(longest)
 for day, (level, key) in days.items():
     week, row = divmod((day - start).days, 7)
     x, y = 66 + week * 14, 90 + row * 16
@@ -104,14 +96,9 @@ for day, (level, key) in days.items():
         f'<g class="tile" style="animation-delay:{delay:.3f}s">'
         f'<rect width="12" height="12" rx="2" fill="{colors[level]}"/>'
     )
-    if day in longest:
-        svg.append(
-            f'<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" '
-            f'stroke="#ffd1d2" stroke-width=".75" style="animation-delay:{delay:.3f}s"/>'
-        )
     svg.append("</g></g>")
 
 for row, label in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
     svg.append(f'<text x="34" y="{100 + row * 16}" fill="#c3a7a9" font-size="12">{label}</text>')
-svg.append('<text x="66" y="223" font-size="13" fill="#c3a7a9">Outlined days mark the longest streak</text></g></svg>')
-write_panel("contribution-calendar", "\n".join(svg) + "\n")
+svg.append('<text x="66" y="223" font-size="13" fill="#c3a7a9">Daily activity levels from GitHub</text></g></svg>')
+write_panel("activity-calendar", "\n".join(svg) + "\n")

@@ -9,21 +9,14 @@
 <title id="title">GitHub contribution streak</title>
 <style>
 .tile { transform-box:fill-box; transform-origin:center; animation:reveal 6s both infinite; }
-.highlight { animation:streak 6s both infinite; }
 @keyframes reveal {
     0%, 100% { opacity:.04; transform:translateY(4px) scale(.32) }
     8% { opacity:1; transform:translateY(-2px) scale(1) }
     14%, 70% { opacity:1; transform:translateY(0) scale(1) }
     79% { opacity:.04; transform:translateY(3px) scale(.35) }
 }
-@keyframes streak {
-    0%, 100% { opacity:0 }
-    7%, 51% { opacity:.95 }
-    65% { opacity:0 }
-}
 @media(prefers-reduced-motion:reduce) {
-    .tile, .highlight { animation:none }
-    .highlight { opacity:.85 }
+    .tile { animation:none }
 }
 </style>
 <rect x=".5" y=".5" width="1039" height="248" rx="17" fill="#12090c" stroke="#482026"/>
@@ -32,7 +25,7 @@
 <text x="58" y="37" font-size="23" font-weight="bold">streak</text>
 <path d="M830 27v192" stroke="#482026"/>
 
-<text x="854" y="53" font-weight="bold" font-size="25">3,221</text><text x="854" y="76" font-size="14" fill="#c3a7a9">contributions shown</text>
+<text x="854" y="53" font-weight="bold" font-size="25">3,220</text><text x="854" y="76" font-size="14" fill="#c3a7a9">contributions shown</text>
 <text x="854" y="111" font-weight="bold" font-size="25">27 days</text><text x="854" y="134" font-size="14" fill="#c3a7a9">current streak</text>
 <text x="854" y="169" font-weight="bold" font-size="25">65 days</text><text x="854" y="192" font-size="14" fill="#c3a7a9">longest streak</text>
 <text x="854" y="214" font-size="13" fill="#c3a7a9">Dec 30 – Mar 04</text>
@@ -41,202 +34,137 @@
 <g transform="translate(66 106)" data-date="2025-12-29" data-level="0" data-count="0"><title>2025-12-29: 0 contributions</title><g class="tile" style="animation-delay:0.015s"><rect width="12" height="12" rx="2" fill="#321219"/>
 </g></g>
 <g transform="translate(66 122)" data-date="2025-12-30" data-level="1" data-count="14"><title>2025-12-30: 14 contributions</title><g class="tile" style="animation-delay:0.030s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.030s"/>
 </g></g>
 <g transform="translate(66 138)" data-date="2025-12-31" data-level="1" data-count="10"><title>2025-12-31: 10 contributions</title><g class="tile" style="animation-delay:0.045s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.045s"/>
 </g></g>
 <text x="66" y="72" fill="#c3a7a9" font-size="13">Jan</text>
 <g transform="translate(66 154)" data-date="2026-01-01" data-level="1" data-count="5"><title>2026-01-01: 5 contributions</title><g class="tile" style="animation-delay:0.060s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.060s"/>
 </g></g>
 <g transform="translate(66 170)" data-date="2026-01-02" data-level="2" data-count="23"><title>2026-01-02: 23 contributions</title><g class="tile" style="animation-delay:0.075s"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.075s"/>
 </g></g>
 <g transform="translate(66 186)" data-date="2026-01-03" data-level="1" data-count="6"><title>2026-01-03: 6 contributions</title><g class="tile" style="animation-delay:0.090s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.090s"/>
 </g></g>
 <g transform="translate(80 90)" data-date="2026-01-04" data-level="1" data-count="7"><title>2026-01-04: 7 contributions</title><g class="tile" style="animation-delay:0.020s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.020s"/>
 </g></g>
 <g transform="translate(80 106)" data-date="2026-01-05" data-level="1" data-count="8"><title>2026-01-05: 8 contributions</title><g class="tile" style="animation-delay:0.035s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.035s"/>
 </g></g>
 <g transform="translate(80 122)" data-date="2026-01-06" data-level="1" data-count="2"><title>2026-01-06: 2 contributions</title><g class="tile" style="animation-delay:0.050s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.050s"/>
 </g></g>
 <g transform="translate(80 138)" data-date="2026-01-07" data-level="1" data-count="10"><title>2026-01-07: 10 contributions</title><g class="tile" style="animation-delay:0.065s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.065s"/>
 </g></g>
 <g transform="translate(80 154)" data-date="2026-01-08" data-level="1" data-count="16"><title>2026-01-08: 16 contributions</title><g class="tile" style="animation-delay:0.080s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.080s"/>
 </g></g>
 <g transform="translate(80 170)" data-date="2026-01-09" data-level="1" data-count="1"><title>2026-01-09: 1 contribution</title><g class="tile" style="animation-delay:0.095s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.095s"/>
 </g></g>
 <g transform="translate(80 186)" data-date="2026-01-10" data-level="1" data-count="6"><title>2026-01-10: 6 contributions</title><g class="tile" style="animation-delay:0.110s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.110s"/>
 </g></g>
 <g transform="translate(94 90)" data-date="2026-01-11" data-level="1" data-count="9"><title>2026-01-11: 9 contributions</title><g class="tile" style="animation-delay:0.040s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.040s"/>
 </g></g>
 <g transform="translate(94 106)" data-date="2026-01-12" data-level="2" data-count="18"><title>2026-01-12: 18 contributions</title><g class="tile" style="animation-delay:0.055s"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.055s"/>
 </g></g>
 <g transform="translate(94 122)" data-date="2026-01-13" data-level="2" data-count="28"><title>2026-01-13: 28 contributions</title><g class="tile" style="animation-delay:0.070s"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.070s"/>
 </g></g>
 <g transform="translate(94 138)" data-date="2026-01-14" data-level="1" data-count="4"><title>2026-01-14: 4 contributions</title><g class="tile" style="animation-delay:0.085s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.085s"/>
 </g></g>
 <g transform="translate(94 154)" data-date="2026-01-15" data-level="1" data-count="10"><title>2026-01-15: 10 contributions</title><g class="tile" style="animation-delay:0.100s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.100s"/>
 </g></g>
 <g transform="translate(94 170)" data-date="2026-01-16" data-level="1" data-count="9"><title>2026-01-16: 9 contributions</title><g class="tile" style="animation-delay:0.115s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.115s"/>
 </g></g>
 <g transform="translate(94 186)" data-date="2026-01-17" data-level="1" data-count="2"><title>2026-01-17: 2 contributions</title><g class="tile" style="animation-delay:0.130s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.130s"/>
 </g></g>
 <g transform="translate(108 90)" data-date="2026-01-18" data-level="3" data-count="45"><title>2026-01-18: 45 contributions</title><g class="tile" style="animation-delay:0.060s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.060s"/>
 </g></g>
 <g transform="translate(108 106)" data-date="2026-01-19" data-level="1" data-count="14"><title>2026-01-19: 14 contributions</title><g class="tile" style="animation-delay:0.075s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.075s"/>
 </g></g>
 <g transform="translate(108 122)" data-date="2026-01-20" data-level="3" data-count="34"><title>2026-01-20: 34 contributions</title><g class="tile" style="animation-delay:0.090s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.090s"/>
 </g></g>
 <g transform="translate(108 138)" data-date="2026-01-21" data-level="2" data-count="21"><title>2026-01-21: 21 contributions</title><g class="tile" style="animation-delay:0.105s"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.105s"/>
 </g></g>
 <g transform="translate(108 154)" data-date="2026-01-22" data-level="2" data-count="18"><title>2026-01-22: 18 contributions</title><g class="tile" style="animation-delay:0.120s"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.120s"/>
 </g></g>
 <g transform="translate(108 170)" data-date="2026-01-23" data-level="1" data-count="14"><title>2026-01-23: 14 contributions</title><g class="tile" style="animation-delay:0.135s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.135s"/>
 </g></g>
 <g transform="translate(108 186)" data-date="2026-01-24" data-level="1" data-count="8"><title>2026-01-24: 8 contributions</title><g class="tile" style="animation-delay:0.150s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.150s"/>
 </g></g>
 <g transform="translate(122 90)" data-date="2026-01-25" data-level="1" data-count="1"><title>2026-01-25: 1 contribution</title><g class="tile" style="animation-delay:0.080s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.080s"/>
 </g></g>
 <g transform="translate(122 106)" data-date="2026-01-26" data-level="1" data-count="2"><title>2026-01-26: 2 contributions</title><g class="tile" style="animation-delay:0.095s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.095s"/>
 </g></g>
 <g transform="translate(122 122)" data-date="2026-01-27" data-level="1" data-count="1"><title>2026-01-27: 1 contribution</title><g class="tile" style="animation-delay:0.110s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.110s"/>
 </g></g>
 <g transform="translate(122 138)" data-date="2026-01-28" data-level="1" data-count="12"><title>2026-01-28: 12 contributions</title><g class="tile" style="animation-delay:0.125s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.125s"/>
 </g></g>
 <g transform="translate(122 154)" data-date="2026-01-29" data-level="1" data-count="1"><title>2026-01-29: 1 contribution</title><g class="tile" style="animation-delay:0.140s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.140s"/>
 </g></g>
 <g transform="translate(122 170)" data-date="2026-01-30" data-level="1" data-count="1"><title>2026-01-30: 1 contribution</title><g class="tile" style="animation-delay:0.155s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.155s"/>
 </g></g>
 <g transform="translate(122 186)" data-date="2026-01-31" data-level="1" data-count="8"><title>2026-01-31: 8 contributions</title><g class="tile" style="animation-delay:0.170s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.170s"/>
 </g></g>
 <text x="136" y="72" fill="#c3a7a9" font-size="13">Feb</text>
 <g transform="translate(136 90)" data-date="2026-02-01" data-level="4" data-count="53"><title>2026-02-01: 53 contributions</title><g class="tile" style="animation-delay:0.100s"><rect width="12" height="12" rx="2" fill="#ff7079"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.100s"/>
 </g></g>
 <g transform="translate(136 106)" data-date="2026-02-02" data-level="1" data-count="8"><title>2026-02-02: 8 contributions</title><g class="tile" style="animation-delay:0.115s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.115s"/>
 </g></g>
 <g transform="translate(136 122)" data-date="2026-02-03" data-level="1" data-count="11"><title>2026-02-03: 11 contributions</title><g class="tile" style="animation-delay:0.130s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.130s"/>
 </g></g>
 <g transform="translate(136 138)" data-date="2026-02-04" data-level="1" data-count="16"><title>2026-02-04: 16 contributions</title><g class="tile" style="animation-delay:0.145s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.145s"/>
 </g></g>
 <g transform="translate(136 154)" data-date="2026-02-05" data-level="1" data-count="1"><title>2026-02-05: 1 contribution</title><g class="tile" style="animation-delay:0.160s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.160s"/>
 </g></g>
 <g transform="translate(136 170)" data-date="2026-02-06" data-level="1" data-count="1"><title>2026-02-06: 1 contribution</title><g class="tile" style="animation-delay:0.175s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.175s"/>
 </g></g>
 <g transform="translate(136 186)" data-date="2026-02-07" data-level="1" data-count="2"><title>2026-02-07: 2 contributions</title><g class="tile" style="animation-delay:0.190s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.190s"/>
 </g></g>
 <g transform="translate(150 90)" data-date="2026-02-08" data-level="1" data-count="1"><title>2026-02-08: 1 contribution</title><g class="tile" style="animation-delay:0.120s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.120s"/>
 </g></g>
 <g transform="translate(150 106)" data-date="2026-02-09" data-level="1" data-count="1"><title>2026-02-09: 1 contribution</title><g class="tile" style="animation-delay:0.135s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.135s"/>
 </g></g>
 <g transform="translate(150 122)" data-date="2026-02-10" data-level="1" data-count="1"><title>2026-02-10: 1 contribution</title><g class="tile" style="animation-delay:0.150s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.150s"/>
 </g></g>
 <g transform="translate(150 138)" data-date="2026-02-11" data-level="1" data-count="1"><title>2026-02-11: 1 contribution</title><g class="tile" style="animation-delay:0.165s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.165s"/>
 </g></g>
 <g transform="translate(150 154)" data-date="2026-02-12" data-level="2" data-count="26"><title>2026-02-12: 26 contributions</title><g class="tile" style="animation-delay:0.180s"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.180s"/>
 </g></g>
 <g transform="translate(150 170)" data-date="2026-02-13" data-level="2" data-count="24"><title>2026-02-13: 24 contributions</title><g class="tile" style="animation-delay:0.195s"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.195s"/>
 </g></g>
 <g transform="translate(150 186)" data-date="2026-02-14" data-level="3" data-count="36"><title>2026-02-14: 36 contributions</title><g class="tile" style="animation-delay:0.210s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.210s"/>
 </g></g>
 <g transform="translate(164 90)" data-date="2026-02-15" data-level="2" data-count="29"><title>2026-02-15: 29 contributions</title><g class="tile" style="animation-delay:0.140s"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.140s"/>
 </g></g>
 <g transform="translate(164 106)" data-date="2026-02-16" data-level="2" data-count="29"><title>2026-02-16: 29 contributions</title><g class="tile" style="animation-delay:0.155s"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.155s"/>
 </g></g>
 <g transform="translate(164 122)" data-date="2026-02-17" data-level="1" data-count="10"><title>2026-02-17: 10 contributions</title><g class="tile" style="animation-delay:0.170s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.170s"/>
 </g></g>
 <g transform="translate(164 138)" data-date="2026-02-18" data-level="1" data-count="11"><title>2026-02-18: 11 contributions</title><g class="tile" style="animation-delay:0.185s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.185s"/>
 </g></g>
 <g transform="translate(164 154)" data-date="2026-02-19" data-level="2" data-count="20"><title>2026-02-19: 20 contributions</title><g class="tile" style="animation-delay:0.200s"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.200s"/>
 </g></g>
 <g transform="translate(164 170)" data-date="2026-02-20" data-level="1" data-count="5"><title>2026-02-20: 5 contributions</title><g class="tile" style="animation-delay:0.215s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.215s"/>
 </g></g>
 <g transform="translate(164 186)" data-date="2026-02-21" data-level="1" data-count="5"><title>2026-02-21: 5 contributions</title><g class="tile" style="animation-delay:0.230s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.230s"/>
 </g></g>
 <g transform="translate(178 90)" data-date="2026-02-22" data-level="2" data-count="17"><title>2026-02-22: 17 contributions</title><g class="tile" style="animation-delay:0.160s"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.160s"/>
 </g></g>
 <g transform="translate(178 106)" data-date="2026-02-23" data-level="2" data-count="17"><title>2026-02-23: 17 contributions</title><g class="tile" style="animation-delay:0.175s"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.175s"/>
 </g></g>
 <g transform="translate(178 122)" data-date="2026-02-24" data-level="1" data-count="3"><title>2026-02-24: 3 contributions</title><g class="tile" style="animation-delay:0.190s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.190s"/>
 </g></g>
 <g transform="translate(178 138)" data-date="2026-02-25" data-level="1" data-count="3"><title>2026-02-25: 3 contributions</title><g class="tile" style="animation-delay:0.205s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.205s"/>
 </g></g>
 <g transform="translate(178 154)" data-date="2026-02-26" data-level="1" data-count="2"><title>2026-02-26: 2 contributions</title><g class="tile" style="animation-delay:0.220s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.220s"/>
 </g></g>
 <g transform="translate(178 170)" data-date="2026-02-27" data-level="1" data-count="3"><title>2026-02-27: 3 contributions</title><g class="tile" style="animation-delay:0.235s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.235s"/>
 </g></g>
 <g transform="translate(178 186)" data-date="2026-02-28" data-level="1" data-count="4"><title>2026-02-28: 4 contributions</title><g class="tile" style="animation-delay:0.250s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.250s"/>
 </g></g>
 <text x="192" y="72" fill="#c3a7a9" font-size="13">Mar</text>
 <g transform="translate(192 90)" data-date="2026-03-01" data-level="1" data-count="2"><title>2026-03-01: 2 contributions</title><g class="tile" style="animation-delay:0.180s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.180s"/>
 </g></g>
 <g transform="translate(192 106)" data-date="2026-03-02" data-level="1" data-count="3"><title>2026-03-02: 3 contributions</title><g class="tile" style="animation-delay:0.195s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.195s"/>
 </g></g>
 <g transform="translate(192 122)" data-date="2026-03-03" data-level="1" data-count="3"><title>2026-03-03: 3 contributions</title><g class="tile" style="animation-delay:0.210s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.210s"/>
 </g></g>
 <g transform="translate(192 138)" data-date="2026-03-04" data-level="1" data-count="1"><title>2026-03-04: 1 contribution</title><g class="tile" style="animation-delay:0.225s"><rect width="12" height="12" rx="2" fill="#711927"/>
-<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.225s"/>
 </g></g>
 <g transform="translate(192 154)" data-date="2026-03-05" data-level="0" data-count="0"><title>2026-03-05: 0 contributions</title><g class="tile" style="animation-delay:0.240s"><rect width="12" height="12" rx="2" fill="#321219"/>
 </g></g>
@@ -854,9 +782,9 @@
 <text x="794" y="72" fill="#c3a7a9" font-size="13">Jan</text>
 <g transform="translate(794 170)" data-date="2027-01-01" data-level="1" data-count="12"><title>2027-01-01: 12 contributions</title><g class="tile" style="animation-delay:1.115s"><rect width="12" height="12" rx="2" fill="#711927"/>
 </g></g>
-<g transform="translate(794 186)" data-date="2027-01-02" data-level="2" data-count="31"><title>2027-01-02: 31 contributions</title><g class="tile" style="animation-delay:1.130s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+<g transform="translate(794 186)" data-date="2027-01-02" data-level="2" data-count="30"><title>2027-01-02: 30 contributions</title><g class="tile" style="animation-delay:1.130s"><rect width="12" height="12" rx="2" fill="#b42337"/>
 </g></g>
 <text x="34" y="116" fill="#c3a7a9" font-size="12">Mon</text>
 <text x="34" y="148" fill="#c3a7a9" font-size="12">Wed</text>
 <text x="34" y="180" fill="#c3a7a9" font-size="12">Fri</text>
-<text x="66" y="223" font-size="13" fill="#c3a7a9">Outlined days mark the longest streak</text></g></g></svg>
+<text x="66" y="223" font-size="13" fill="#c3a7a9">Daily activity levels from GitHub</text></g></g></svg>

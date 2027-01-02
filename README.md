@@ -6,7 +6,7 @@
 
 <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stats-static.svg"><img src="assets/stats.svg" width="100%" alt="Public original repository stats and primary language distribution."></picture></p>
 
-<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/contribution-calendar-static.svg"><img src="assets/contribution-calendar.svg" width="100%" alt="Contribution calendar with a sweeping block reveal and cycling colors, an animated outline around the longest streak, and current and longest streak totals."></picture></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-calendar-static.svg"><img src="assets/activity-calendar.svg" width="100%" alt="Contribution calendar with a sweeping block reveal and cycling colors, and current and longest streak totals."></picture></p>
 
 <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/theme/projects-static.svg"><img src="assets/theme/projects.svg" width="100%" alt="Projects"></picture></p>
 
