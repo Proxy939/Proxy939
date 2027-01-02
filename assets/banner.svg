@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="400" viewBox="0 0 1040 400" role="img" aria-labelledby="title">
+  <title id="title">Aaradhy Patil — AI and full-stack developer</title>
+  <defs>
+    <linearGradient id="background"><stop stop-color="#0c0d0e"/><stop offset="1" stop-color="#212723"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b8ff42" stroke-opacity=".12"/></pattern>
+    <clipPath id="frame"><rect width="1040" height="400" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1040" height="400" fill="url(#background)"/>
+    <path d="M820 0H1040V355H630Z" fill="url(#grid)"/>
+    <path d="M837 72H972L822 314H686Z" fill="#b8ff42" opacity=".08"/>
+    <path d="M871 90L976 282H926L905 242H827L805 282H755L860 90ZM848 203H884L866 167Z" fill="#b8ff42" fill-rule="evenodd"/>
+    <rect x="44" y="37" width="10" height="10" fill="#b8ff42"/>
+    <g font-family="monospace" font-size="16" letter-spacing="2" fill="#dadecf">
+      <text x="66" y="47">@PROXY939</text>
+      <text x="996" y="47" text-anchor="end">DEVELOPER PORTFOLIO</text>
+    </g>
+    <path d="M44 65H996" stroke="#62675c"/>
+    <g font-family="Arial, sans-serif" font-weight="900">
+      <text x="44" y="160" font-size="96" fill="#f4f5ed">AARADHY</text>
+      <text x="44" y="253" font-size="96" fill="#f4f5ed">PATIL<tspan fill="#b8ff42">.</tspan></text>
+      <text x="49" y="308" font-size="23" letter-spacing="4" fill="#dadecf">AI + FULL-STACK DEVELOPER</text>
+    </g>
+    <rect y="354" width="1040" height="46" fill="#b8ff42"/>
+    <text x="520" y="384" text-anchor="middle" fill="#10120e" font-family="monospace" font-weight="bold" font-size="18" letter-spacing="2">PYTHON / TYPESCRIPT / JAVASCRIPT / KOTLIN</text>
+  </g>
+</svg>

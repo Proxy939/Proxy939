@@ -1,39 +1,31 @@
-<h1 align="center">Hi 👋, I'm Aaradhy Patil</h1>
-<h3 align="center">I am a Software Enthusiast on a mission to bridge the gap between Human logic and Machine Intelligence</h3>
+<img src="assets/banner.svg" width="100%" alt="Aaradhy Patil, AI and full-stack developer">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=proxy939&label=Profile%20views&color=0e75b6&style=flat" alt="proxy939" /> </p>
+[Portfolio](https://aaradhypatil.vercel.app/) / [GitHub](https://github.com/Proxy939)
 
+## ▪ About
 
+Computer engineering student building AI and full-stack projects. I’m interested in how software can bridge human logic and machine intelligence, and I learn by building.
 
-- 🔭 I’m currently working on **Myself**
+```text
+git log --oneline
+  * AstraShield       Orbital collision avoidance and risk scoring
+  * pipeline-builder Visual data workflows with step-by-step tracing
+  * Kizuna           Real-time anime video upscaling
+```
 
-- Computer Engineering student | AI & Full-Stack Projects | Learning by building 🚀
+## ▪ Stack
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Proxy939/Proxy939/main/hm.gif" width="900" />
-</p>
+`Python` · `TypeScript` · `JavaScript` · `Kotlin` · `HTML/CSS`
 
-<!-- ===================== -->
-<!--  PAC-MAN CONTRIBUTION  -->
-<!-- ===================== -->
+## ▪ Contribution activity
 
-<div align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Proxy939/Proxy939/output/pacman-contribution-graph-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Proxy939/Proxy939/output/pacman-contribution-graph.svg"
-    />
-    <img
-      src="https://raw.githubusercontent.com/Proxy939/Proxy939/output/pacman-contribution-graph.svg"
-      alt="Pac-Man eating my GitHub contributions"
-      title="Pac-Man Contribution Graph"
-      width="100%"
-    />
-  </picture>
-</div>
+<img src="assets/contributions.svg" width="100%" alt="GitHub contribution calendar. Red blocks rise and fall in a wave, with brighter blocks showing more activity.">
 
-<br/>
+## ▪ Selected projects
+
+| Project | What it does |
+| --- | --- |
+| [AstraShield](https://github.com/Proxy939/AstraShield) | Visualizes satellite orbits and scores potential collisions. |
+| [Pipeline Builder](https://github.com/Proxy939/pipeline-builder) | Builds and simulates data pipelines on a visual canvas. |
+| [Kizuna](https://github.com/Proxy939/Kizuna--Anime-4K-Upscaler) | Upscales anime video in real time. |
+| [EmPay](https://github.com/Proxy939/EmPay) | Manages employee records, payroll, and HR metrics. |

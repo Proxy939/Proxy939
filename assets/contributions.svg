@@ -1,0 +1,2208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="252" viewBox="0 0 1040 252" role="img" aria-labelledby="title">
+<title id="title">GitHub contribution calendar</title>
+<style>.still { display: none } @media (prefers-reduced-motion: reduce) { .lift { display: none } .still { display: inline } }</style>
+<rect width="1040" height="252" rx="18" fill="#140d0e"/>
+<rect x="24" y="23" width="10" height="10" rx="2" fill="#ff675a"/>
+<g fill="#f4dedb" font-family="monospace">
+<text x="47" y="34" font-size="20" font-weight="bold">git activity</text>
+<text x="1016" y="34" text-anchor="end" font-size="14">PUBLIC CONTRIBUTION CALENDAR</text>
+</g>
+<text x="99" y="64" fill="#c7aaa7" font-family="monospace" font-size="13">Dec</text>
+<g transform="translate(99 79)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(99 97)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(99 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.070s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(99 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.105s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(99 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.140s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(99 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.175s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(99 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.210s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<text x="116" y="64" fill="#c7aaa7" font-family="monospace" font-size="13">Jan</text>
+<g transform="translate(116 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.075s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(116 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.110s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(116 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.145s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(116 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.180s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(116 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.215s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(116 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.250s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(116 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.285s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(133 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.150s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(133 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.185s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(133 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.220s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(133 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.255s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(133 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.290s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(133 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.325s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(133 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.360s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(150 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#e84f42"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#e84f42"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.225s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(150 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.260s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(150 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#e84f42"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#e84f42"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.295s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(150 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.330s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(150 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.365s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(150 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.400s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(150 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.435s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(167 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.300s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(167 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.335s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(167 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.370s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(167 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.405s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(167 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.440s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(167 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.475s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(167 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.510s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<text x="184" y="64" fill="#c7aaa7" font-family="monospace" font-size="13">Feb</text>
+<g transform="translate(184 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#ff796d"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#ff796d"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.375s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(184 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.410s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(184 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.445s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(184 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.480s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(184 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.515s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(184 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.550s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(184 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.585s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(201 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.450s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(201 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.485s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(201 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.520s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(201 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.555s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(201 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.590s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(201 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.625s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(201 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#e84f42"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#e84f42"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.660s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(218 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.525s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(218 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.560s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(218 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.595s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(218 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.630s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(218 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.665s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(218 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.700s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(218 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.735s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(235 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.600s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(235 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.635s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(235 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.670s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(235 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.705s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(235 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.740s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(235 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.775s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(235 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.810s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<text x="252" y="64" fill="#c7aaa7" font-family="monospace" font-size="13">Mar</text>
+<g transform="translate(252 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.675s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(252 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.710s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(252 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.745s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(252 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.780s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(252 151)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(252 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.850s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(252 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.885s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(269 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.750s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(269 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.785s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(269 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.820s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(269 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.855s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(269 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.890s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(269 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.925s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(269 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.960s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(286 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#e84f42"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#e84f42"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.825s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(286 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.860s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(286 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.895s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(286 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.930s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(286 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.965s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(286 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.000s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(286 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.035s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(303 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.900s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(303 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.935s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(303 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.970s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(303 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.005s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(303 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.040s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(303 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.075s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(303 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.110s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(320 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="0.975s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(320 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.010s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(320 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.045s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(320 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.080s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(320 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.115s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(320 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.150s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(320 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.185s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<text x="337" y="64" fill="#c7aaa7" font-family="monospace" font-size="13">Apr</text>
+<g transform="translate(337 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.050s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(337 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.085s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(337 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.120s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(337 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.155s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(337 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.190s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(337 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.225s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(337 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.260s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(354 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.125s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(354 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.160s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(354 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.195s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(354 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.230s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(354 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.265s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(354 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.300s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(354 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.335s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(371 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.200s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(371 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.235s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(371 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.270s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(371 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.305s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(371 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.340s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(371 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#e84f42"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#e84f42"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.375s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(371 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.410s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(388 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.275s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(388 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.310s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(388 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.345s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(388 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.380s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(388 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.415s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(388 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.450s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(388 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.485s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<text x="405" y="64" fill="#c7aaa7" font-family="monospace" font-size="13">May</text>
+<g transform="translate(405 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.350s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(405 97)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(405 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.420s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(405 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.455s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(405 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.490s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(405 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.525s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(405 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.560s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(422 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.425s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(422 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.460s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(422 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.495s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(422 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.530s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(422 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.565s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(422 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.600s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(422 187)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(439 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.500s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(439 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.535s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(439 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.570s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(439 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.605s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(439 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.640s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(439 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.675s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(439 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.710s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(456 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.575s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(456 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.610s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(456 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.645s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(456 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.680s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(456 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.715s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(456 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.750s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(456 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.785s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(473 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.650s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(473 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.685s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(473 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.720s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(473 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.755s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(473 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.790s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(473 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.825s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(473 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.860s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<text x="490" y="64" fill="#c7aaa7" font-family="monospace" font-size="13">Jun</text>
+<g transform="translate(490 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.725s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(490 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#e84f42"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#e84f42"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.760s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(490 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#ff796d"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#ff796d"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.795s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(490 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#e84f42"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#e84f42"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.830s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(490 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.865s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(490 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.900s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(490 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.935s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(507 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.800s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(507 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#e84f42"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#e84f42"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.835s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(507 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#e84f42"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#e84f42"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.870s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(507 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.905s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(507 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#e84f42"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#e84f42"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.940s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(507 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.975s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(507 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.010s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(524 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.875s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(524 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.910s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(524 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.945s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(524 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.980s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(524 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.015s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(524 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.050s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(524 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.085s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(541 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.950s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(541 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="1.985s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(541 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.020s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(541 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.055s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(541 151)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(541 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.125s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(541 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#e84f42"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#e84f42"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.160s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<text x="558" y="64" fill="#c7aaa7" font-family="monospace" font-size="13">Jul</text>
+<g transform="translate(558 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.025s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(558 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.060s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(558 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.095s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(558 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.130s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(558 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.165s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(558 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.200s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(558 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.235s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(575 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.100s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(575 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.135s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(575 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.170s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(575 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.205s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(575 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.240s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(575 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.275s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(575 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.310s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(592 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.175s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(592 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.210s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(592 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.245s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(592 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.280s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(592 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.315s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(592 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.350s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(592 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.385s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(609 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.250s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(609 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.285s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(609 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#ff796d"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#ff796d"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.320s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(609 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.355s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(609 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.390s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(609 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.425s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(609 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.460s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<text x="626" y="64" fill="#c7aaa7" font-family="monospace" font-size="13">Aug</text>
+<g transform="translate(626 79)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(626 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.360s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(626 115)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(626 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.430s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(626 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.465s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(626 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.500s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(626 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.535s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(643 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.400s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(643 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.435s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(643 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.470s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(643 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.505s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(643 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.540s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(643 169)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(643 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.610s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(660 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.475s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(660 97)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(660 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.545s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(660 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.580s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(660 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.615s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(660 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.650s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(660 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.685s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(677 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.550s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(677 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.585s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(677 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.620s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(677 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.655s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(677 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.690s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(677 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.725s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(677 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.760s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(694 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.625s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(694 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.660s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(694 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.695s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(694 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.730s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(694 151)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(694 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.800s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(694 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.835s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<text x="711" y="64" fill="#c7aaa7" font-family="monospace" font-size="13">Sep</text>
+<g transform="translate(711 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.700s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(711 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.735s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(711 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.770s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(711 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.805s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(711 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.840s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(711 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.875s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(711 187)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(728 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.775s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(728 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.810s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(728 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.845s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(728 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.880s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(728 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.915s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(728 169)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(728 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.985s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(745 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.850s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(745 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.885s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(745 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.920s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(745 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.955s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(745 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.990s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(745 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.025s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(745 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.060s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(762 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.925s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(762 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.960s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(762 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="2.995s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(762 133)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(762 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.065s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(762 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.100s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(762 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.135s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<text x="779" y="64" fill="#c7aaa7" font-family="monospace" font-size="13">Oct</text>
+<g transform="translate(779 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.000s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(779 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.035s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(779 115)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(779 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.105s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(779 151)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(779 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.175s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(779 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.210s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(796 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.075s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(796 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.110s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(796 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.145s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(796 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.180s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(796 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.215s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(796 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.250s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(796 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.285s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(813 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.150s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(813 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.185s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(813 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.220s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(813 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.255s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(813 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.290s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(813 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.325s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(813 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.360s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(830 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.225s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(830 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.260s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(830 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.295s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(830 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#e84f42"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#e84f42"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.330s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(830 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.365s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(830 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.400s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(830 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.435s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<text x="847" y="64" fill="#c7aaa7" font-family="monospace" font-size="13">Nov</text>
+<g transform="translate(847 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.300s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(847 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.335s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(847 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.370s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(847 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.405s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(847 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.440s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(847 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.475s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(847 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.510s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(864 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.375s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(864 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.410s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(864 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.445s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(864 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.480s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(864 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.515s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(864 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.550s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(864 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.585s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(881 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.450s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(881 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.485s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(881 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.520s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(881 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.555s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(881 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.590s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(881 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.625s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(881 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.660s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(898 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.525s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(898 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.560s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(898 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.595s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(898 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.630s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(898 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.665s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(898 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.700s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(898 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.735s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(915 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.600s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(915 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.635s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(915 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.670s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(915 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#ff796d"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#ff796d"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.705s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(915 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#ff796d"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#ff796d"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.740s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(915 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.775s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(915 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.810s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<text x="932" y="64" fill="#c7aaa7" font-family="monospace" font-size="13">Dec</text>
+<g transform="translate(932 79)">
+<rect width="13" height="13" rx="2" fill="#291516"/>
+</g>
+<g transform="translate(932 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.710s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(932 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.745s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(932 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.780s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(932 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.815s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(932 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.850s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(932 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.885s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(949 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.750s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(949 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.785s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(949 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.820s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(949 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.855s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(949 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.890s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(949 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.925s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(949 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.960s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(966 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.825s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(966 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.860s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(966 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.895s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(966 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.930s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(966 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.965s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(966 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="4.000s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(966 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="4.035s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(983 79)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.900s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(983 97)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.935s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(983 115)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="3.970s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(983 133)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="4.005s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(983 151)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="4.040s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(983 169)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#632321"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#632321"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 0" keyTimes="0;.12;.26;1" begin="4.075s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<g transform="translate(983 187)">
+<g class="still"><rect width="13" height="13" rx="2" fill="#a1322b"/></g><rect width="13" height="13" rx="2" fill="#291516"/>
+<g class="lift"><rect width="13" height="13" rx="2" fill="#a1322b"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.12;.26;1" begin="4.110s" dur="4.8s" repeatCount="indefinite"/>
+</g>
+</g>
+<text x="48" y="107" fill="#c7aaa7" font-family="monospace" font-size="13">Mon</text>
+<text x="48" y="143" fill="#c7aaa7" font-family="monospace" font-size="13">Wed</text>
+<text x="48" y="179" fill="#c7aaa7" font-family="monospace" font-size="13">Fri</text>
+<text x="48" y="225" fill="#c7aaa7" font-family="monospace" font-size="13">Dec 2025 – Jan 2027 / 354 active days</text>
+<text x="848" y="225" fill="#c7aaa7" font-family="monospace" font-size="13">Less</text>
+<rect x="885" y="214" width="13" height="13" rx="2" fill="#291516"/>
+<rect x="902" y="214" width="13" height="13" rx="2" fill="#632321"/>
+<rect x="919" y="214" width="13" height="13" rx="2" fill="#a1322b"/>
+<rect x="936" y="214" width="13" height="13" rx="2" fill="#e84f42"/>
+<rect x="953" y="214" width="13" height="13" rx="2" fill="#ff796d"/>
+<text x="975" y="225" fill="#c7aaa7" font-family="monospace" font-size="13">More</text></svg>
