@@ -1,0 +1,1208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="249" viewBox="0 0 1040 249" role="img" aria-labelledby="title">
+<title id="title">GitHub contribution streak</title>
+
+<rect x=".5" y=".5" width="1039" height="248" rx="17" fill="#12090c" stroke="#482026"/>
+<rect x="34" y="24" width="12" height="12" rx="2" fill="#ff484f"/>
+<g font-family="ui-monospace,Consolas,monospace" fill="#f3e6e5">
+<text x="58" y="37" font-size="23" font-weight="bold">streak</text>
+<path d="M830 27v192" stroke="#482026"/>
+
+<text x="854" y="53" font-weight="bold" font-size="25">3,213</text><text x="854" y="76" font-size="14" fill="#c3a7a9">contributions shown</text>
+<text x="854" y="111" font-weight="bold" font-size="25">27 days</text><text x="854" y="134" font-size="14" fill="#c3a7a9">current streak</text>
+<text x="854" y="169" font-weight="bold" font-size="25">65 days</text><text x="854" y="192" font-size="14" fill="#c3a7a9">longest streak</text>
+<text x="854" y="214" font-size="13" fill="#c3a7a9">Dec 30 – Mar 04</text>
+<text x="66" y="72" fill="#c3a7a9" font-size="13">Dec</text>
+<g transform="translate(66 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.000s"/>
+</g>
+<g transform="translate(66 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.015s"/>
+</g>
+<g transform="translate(66 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.030s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.030s"/>
+</g>
+<g transform="translate(66 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.045s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.045s"/>
+</g>
+<g transform="translate(66 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.060s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.060s"/>
+</g>
+<g transform="translate(66 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.075s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.075s"/>
+</g>
+<g transform="translate(66 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.090s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.090s"/>
+</g>
+<text x="80" y="72" fill="#c3a7a9" font-size="13">Jan</text>
+<g transform="translate(80 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.020s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.020s"/>
+</g>
+<g transform="translate(80 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.035s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.035s"/>
+</g>
+<g transform="translate(80 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.050s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.050s"/>
+</g>
+<g transform="translate(80 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.065s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.065s"/>
+</g>
+<g transform="translate(80 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.080s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.080s"/>
+</g>
+<g transform="translate(80 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.095s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.095s"/>
+</g>
+<g transform="translate(80 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.110s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.110s"/>
+</g>
+<g transform="translate(94 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.040s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.040s"/>
+</g>
+<g transform="translate(94 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.055s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.055s"/>
+</g>
+<g transform="translate(94 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.070s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.070s"/>
+</g>
+<g transform="translate(94 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.085s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.085s"/>
+</g>
+<g transform="translate(94 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.100s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.100s"/>
+</g>
+<g transform="translate(94 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.115s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.115s"/>
+</g>
+<g transform="translate(94 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.130s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.130s"/>
+</g>
+<g transform="translate(108 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.060s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.060s"/>
+</g>
+<g transform="translate(108 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.075s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.075s"/>
+</g>
+<g transform="translate(108 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.090s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.090s"/>
+</g>
+<g transform="translate(108 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.105s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.105s"/>
+</g>
+<g transform="translate(108 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.120s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.120s"/>
+</g>
+<g transform="translate(108 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.135s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.135s"/>
+</g>
+<g transform="translate(108 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.150s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.150s"/>
+</g>
+<g transform="translate(122 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.080s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.080s"/>
+</g>
+<g transform="translate(122 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.095s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.095s"/>
+</g>
+<g transform="translate(122 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.110s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.110s"/>
+</g>
+<g transform="translate(122 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.125s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.125s"/>
+</g>
+<g transform="translate(122 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.140s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.140s"/>
+</g>
+<g transform="translate(122 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.155s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.155s"/>
+</g>
+<g transform="translate(122 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.170s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.170s"/>
+</g>
+<text x="136" y="72" fill="#c3a7a9" font-size="13">Feb</text>
+<g transform="translate(136 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ff7079" style="animation-delay:0.100s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.100s"/>
+</g>
+<g transform="translate(136 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.115s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.115s"/>
+</g>
+<g transform="translate(136 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.130s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.130s"/>
+</g>
+<g transform="translate(136 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.145s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.145s"/>
+</g>
+<g transform="translate(136 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.160s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.160s"/>
+</g>
+<g transform="translate(136 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.175s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.175s"/>
+</g>
+<g transform="translate(136 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.190s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.190s"/>
+</g>
+<g transform="translate(150 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.120s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.120s"/>
+</g>
+<g transform="translate(150 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.135s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.135s"/>
+</g>
+<g transform="translate(150 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.150s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.150s"/>
+</g>
+<g transform="translate(150 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.165s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.165s"/>
+</g>
+<g transform="translate(150 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.180s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.180s"/>
+</g>
+<g transform="translate(150 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.195s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.195s"/>
+</g>
+<g transform="translate(150 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.210s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.210s"/>
+</g>
+<g transform="translate(164 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.140s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.140s"/>
+</g>
+<g transform="translate(164 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.155s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.155s"/>
+</g>
+<g transform="translate(164 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.170s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.170s"/>
+</g>
+<g transform="translate(164 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.185s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.185s"/>
+</g>
+<g transform="translate(164 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.200s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.200s"/>
+</g>
+<g transform="translate(164 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.215s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.215s"/>
+</g>
+<g transform="translate(164 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.230s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.230s"/>
+</g>
+<g transform="translate(178 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.160s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.160s"/>
+</g>
+<g transform="translate(178 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.175s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.175s"/>
+</g>
+<g transform="translate(178 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.190s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.190s"/>
+</g>
+<g transform="translate(178 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.205s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.205s"/>
+</g>
+<g transform="translate(178 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.220s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.220s"/>
+</g>
+<g transform="translate(178 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.235s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.235s"/>
+</g>
+<g transform="translate(178 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.250s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.250s"/>
+</g>
+<text x="192" y="72" fill="#c3a7a9" font-size="13">Mar</text>
+<g transform="translate(192 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.180s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.180s"/>
+</g>
+<g transform="translate(192 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.195s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.195s"/>
+</g>
+<g transform="translate(192 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.210s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.210s"/>
+</g>
+<g transform="translate(192 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.225s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.225s"/>
+</g>
+<g transform="translate(192 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.240s"/>
+</g>
+<g transform="translate(192 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.255s"/>
+</g>
+<g transform="translate(192 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.270s"/>
+</g>
+<g transform="translate(206 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.200s"/>
+</g>
+<g transform="translate(206 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.215s"/>
+</g>
+<g transform="translate(206 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.230s"/>
+</g>
+<g transform="translate(206 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.245s"/>
+</g>
+<g transform="translate(206 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.260s"/>
+</g>
+<g transform="translate(206 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.275s"/>
+</g>
+<g transform="translate(206 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.290s"/>
+</g>
+<g transform="translate(220 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.220s"/>
+</g>
+<g transform="translate(220 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.235s"/>
+</g>
+<g transform="translate(220 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.250s"/>
+</g>
+<g transform="translate(220 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.265s"/>
+</g>
+<g transform="translate(220 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.280s"/>
+</g>
+<g transform="translate(220 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.295s"/>
+</g>
+<g transform="translate(220 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.310s"/>
+</g>
+<g transform="translate(234 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.240s"/>
+</g>
+<g transform="translate(234 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.255s"/>
+</g>
+<g transform="translate(234 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.270s"/>
+</g>
+<g transform="translate(234 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.285s"/>
+</g>
+<g transform="translate(234 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.300s"/>
+</g>
+<g transform="translate(234 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.315s"/>
+</g>
+<g transform="translate(234 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.330s"/>
+</g>
+<g transform="translate(248 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.260s"/>
+</g>
+<g transform="translate(248 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.275s"/>
+</g>
+<g transform="translate(248 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.290s"/>
+</g>
+<g transform="translate(248 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.305s"/>
+</g>
+<g transform="translate(248 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.320s"/>
+</g>
+<g transform="translate(248 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.335s"/>
+</g>
+<g transform="translate(248 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.350s"/>
+</g>
+<text x="262" y="72" fill="#c3a7a9" font-size="13">Apr</text>
+<g transform="translate(262 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.280s"/>
+</g>
+<g transform="translate(262 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.295s"/>
+</g>
+<g transform="translate(262 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.310s"/>
+</g>
+<g transform="translate(262 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.325s"/>
+</g>
+<g transform="translate(262 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.340s"/>
+</g>
+<g transform="translate(262 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.355s"/>
+</g>
+<g transform="translate(262 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.370s"/>
+</g>
+<g transform="translate(276 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.300s"/>
+</g>
+<g transform="translate(276 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.315s"/>
+</g>
+<g transform="translate(276 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.330s"/>
+</g>
+<g transform="translate(276 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.345s"/>
+</g>
+<g transform="translate(276 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.360s"/>
+</g>
+<g transform="translate(276 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.375s"/>
+</g>
+<g transform="translate(276 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.390s"/>
+</g>
+<g transform="translate(290 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.320s"/>
+</g>
+<g transform="translate(290 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.335s"/>
+</g>
+<g transform="translate(290 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.350s"/>
+</g>
+<g transform="translate(290 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.365s"/>
+</g>
+<g transform="translate(290 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.380s"/>
+</g>
+<g transform="translate(290 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.395s"/>
+</g>
+<g transform="translate(290 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.410s"/>
+</g>
+<g transform="translate(304 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.340s"/>
+</g>
+<g transform="translate(304 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.355s"/>
+</g>
+<g transform="translate(304 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.370s"/>
+</g>
+<g transform="translate(304 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.385s"/>
+</g>
+<g transform="translate(304 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.400s"/>
+</g>
+<g transform="translate(304 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.415s"/>
+</g>
+<g transform="translate(304 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.430s"/>
+</g>
+<text x="318" y="72" fill="#c3a7a9" font-size="13">May</text>
+<g transform="translate(318 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.360s"/>
+</g>
+<g transform="translate(318 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.375s"/>
+</g>
+<g transform="translate(318 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.390s"/>
+</g>
+<g transform="translate(318 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.405s"/>
+</g>
+<g transform="translate(318 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.420s"/>
+</g>
+<g transform="translate(318 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.435s"/>
+</g>
+<g transform="translate(318 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.450s"/>
+</g>
+<g transform="translate(332 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.380s"/>
+</g>
+<g transform="translate(332 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.395s"/>
+</g>
+<g transform="translate(332 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.410s"/>
+</g>
+<g transform="translate(332 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.425s"/>
+</g>
+<g transform="translate(332 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.440s"/>
+</g>
+<g transform="translate(332 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.455s"/>
+</g>
+<g transform="translate(332 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.470s"/>
+</g>
+<g transform="translate(346 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.400s"/>
+</g>
+<g transform="translate(346 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.415s"/>
+</g>
+<g transform="translate(346 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.430s"/>
+</g>
+<g transform="translate(346 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.445s"/>
+</g>
+<g transform="translate(346 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.460s"/>
+</g>
+<g transform="translate(346 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.475s"/>
+</g>
+<g transform="translate(346 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.490s"/>
+</g>
+<g transform="translate(360 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.420s"/>
+</g>
+<g transform="translate(360 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.435s"/>
+</g>
+<g transform="translate(360 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.450s"/>
+</g>
+<g transform="translate(360 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.465s"/>
+</g>
+<g transform="translate(360 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.480s"/>
+</g>
+<g transform="translate(360 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.495s"/>
+</g>
+<g transform="translate(360 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.510s"/>
+</g>
+<g transform="translate(374 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.440s"/>
+</g>
+<g transform="translate(374 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.455s"/>
+</g>
+<g transform="translate(374 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.470s"/>
+</g>
+<g transform="translate(374 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.485s"/>
+</g>
+<g transform="translate(374 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.500s"/>
+</g>
+<g transform="translate(374 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.515s"/>
+</g>
+<g transform="translate(374 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.530s"/>
+</g>
+<text x="388" y="72" fill="#c3a7a9" font-size="13">Jun</text>
+<g transform="translate(388 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.460s"/>
+</g>
+<g transform="translate(388 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.475s"/>
+</g>
+<g transform="translate(388 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ff7079" style="animation-delay:0.490s"/>
+</g>
+<g transform="translate(388 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.505s"/>
+</g>
+<g transform="translate(388 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.520s"/>
+</g>
+<g transform="translate(388 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.535s"/>
+</g>
+<g transform="translate(388 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.550s"/>
+</g>
+<g transform="translate(402 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.480s"/>
+</g>
+<g transform="translate(402 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.495s"/>
+</g>
+<g transform="translate(402 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.510s"/>
+</g>
+<g transform="translate(402 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.525s"/>
+</g>
+<g transform="translate(402 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.540s"/>
+</g>
+<g transform="translate(402 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.555s"/>
+</g>
+<g transform="translate(402 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.570s"/>
+</g>
+<g transform="translate(416 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.500s"/>
+</g>
+<g transform="translate(416 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.515s"/>
+</g>
+<g transform="translate(416 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.530s"/>
+</g>
+<g transform="translate(416 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.545s"/>
+</g>
+<g transform="translate(416 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.560s"/>
+</g>
+<g transform="translate(416 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.575s"/>
+</g>
+<g transform="translate(416 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.590s"/>
+</g>
+<g transform="translate(430 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.520s"/>
+</g>
+<g transform="translate(430 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.535s"/>
+</g>
+<g transform="translate(430 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.550s"/>
+</g>
+<g transform="translate(430 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.565s"/>
+</g>
+<g transform="translate(430 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.580s"/>
+</g>
+<g transform="translate(430 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.595s"/>
+</g>
+<g transform="translate(430 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.610s"/>
+</g>
+<text x="444" y="72" fill="#c3a7a9" font-size="13">Jul</text>
+<g transform="translate(444 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.540s"/>
+</g>
+<g transform="translate(444 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.555s"/>
+</g>
+<g transform="translate(444 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.570s"/>
+</g>
+<g transform="translate(444 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.585s"/>
+</g>
+<g transform="translate(444 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.600s"/>
+</g>
+<g transform="translate(444 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.615s"/>
+</g>
+<g transform="translate(444 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.630s"/>
+</g>
+<g transform="translate(458 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.560s"/>
+</g>
+<g transform="translate(458 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.575s"/>
+</g>
+<g transform="translate(458 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.590s"/>
+</g>
+<g transform="translate(458 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.605s"/>
+</g>
+<g transform="translate(458 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.620s"/>
+</g>
+<g transform="translate(458 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.635s"/>
+</g>
+<g transform="translate(458 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.650s"/>
+</g>
+<g transform="translate(472 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.580s"/>
+</g>
+<g transform="translate(472 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.595s"/>
+</g>
+<g transform="translate(472 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.610s"/>
+</g>
+<g transform="translate(472 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.625s"/>
+</g>
+<g transform="translate(472 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.640s"/>
+</g>
+<g transform="translate(472 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.655s"/>
+</g>
+<g transform="translate(472 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.670s"/>
+</g>
+<g transform="translate(486 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.600s"/>
+</g>
+<g transform="translate(486 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.615s"/>
+</g>
+<g transform="translate(486 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ff7079" style="animation-delay:0.630s"/>
+</g>
+<g transform="translate(486 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.645s"/>
+</g>
+<g transform="translate(486 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.660s"/>
+</g>
+<g transform="translate(486 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.675s"/>
+</g>
+<g transform="translate(486 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.690s"/>
+</g>
+<text x="500" y="72" fill="#c3a7a9" font-size="13">Aug</text>
+<g transform="translate(500 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.620s"/>
+</g>
+<g transform="translate(500 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.635s"/>
+</g>
+<g transform="translate(500 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.650s"/>
+</g>
+<g transform="translate(500 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.665s"/>
+</g>
+<g transform="translate(500 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.680s"/>
+</g>
+<g transform="translate(500 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.695s"/>
+</g>
+<g transform="translate(500 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.710s"/>
+</g>
+<g transform="translate(514 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.640s"/>
+</g>
+<g transform="translate(514 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.655s"/>
+</g>
+<g transform="translate(514 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.670s"/>
+</g>
+<g transform="translate(514 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.685s"/>
+</g>
+<g transform="translate(514 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.700s"/>
+</g>
+<g transform="translate(514 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.715s"/>
+</g>
+<g transform="translate(514 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.730s"/>
+</g>
+<g transform="translate(528 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.660s"/>
+</g>
+<g transform="translate(528 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.675s"/>
+</g>
+<g transform="translate(528 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.690s"/>
+</g>
+<g transform="translate(528 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.705s"/>
+</g>
+<g transform="translate(528 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.720s"/>
+</g>
+<g transform="translate(528 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.735s"/>
+</g>
+<g transform="translate(528 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.750s"/>
+</g>
+<g transform="translate(542 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.680s"/>
+</g>
+<g transform="translate(542 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.695s"/>
+</g>
+<g transform="translate(542 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.710s"/>
+</g>
+<g transform="translate(542 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.725s"/>
+</g>
+<g transform="translate(542 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.740s"/>
+</g>
+<g transform="translate(542 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.755s"/>
+</g>
+<g transform="translate(542 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.770s"/>
+</g>
+<g transform="translate(556 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.700s"/>
+</g>
+<g transform="translate(556 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.715s"/>
+</g>
+<g transform="translate(556 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.730s"/>
+</g>
+<g transform="translate(556 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.745s"/>
+</g>
+<g transform="translate(556 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.760s"/>
+</g>
+<g transform="translate(556 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.775s"/>
+</g>
+<g transform="translate(556 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.790s"/>
+</g>
+<text x="570" y="72" fill="#c3a7a9" font-size="13">Sep</text>
+<g transform="translate(570 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.720s"/>
+</g>
+<g transform="translate(570 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.735s"/>
+</g>
+<g transform="translate(570 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.750s"/>
+</g>
+<g transform="translate(570 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.765s"/>
+</g>
+<g transform="translate(570 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.780s"/>
+</g>
+<g transform="translate(570 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.795s"/>
+</g>
+<g transform="translate(570 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.810s"/>
+</g>
+<g transform="translate(584 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.740s"/>
+</g>
+<g transform="translate(584 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.755s"/>
+</g>
+<g transform="translate(584 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.770s"/>
+</g>
+<g transform="translate(584 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.785s"/>
+</g>
+<g transform="translate(584 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.800s"/>
+</g>
+<g transform="translate(584 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.815s"/>
+</g>
+<g transform="translate(584 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.830s"/>
+</g>
+<g transform="translate(598 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.760s"/>
+</g>
+<g transform="translate(598 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.775s"/>
+</g>
+<g transform="translate(598 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.790s"/>
+</g>
+<g transform="translate(598 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.805s"/>
+</g>
+<g transform="translate(598 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.820s"/>
+</g>
+<g transform="translate(598 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.835s"/>
+</g>
+<g transform="translate(598 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.850s"/>
+</g>
+<g transform="translate(612 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.780s"/>
+</g>
+<g transform="translate(612 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.795s"/>
+</g>
+<g transform="translate(612 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.810s"/>
+</g>
+<g transform="translate(612 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.825s"/>
+</g>
+<g transform="translate(612 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.840s"/>
+</g>
+<g transform="translate(612 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.855s"/>
+</g>
+<g transform="translate(612 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.870s"/>
+</g>
+<text x="626" y="72" fill="#c3a7a9" font-size="13">Oct</text>
+<g transform="translate(626 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.800s"/>
+</g>
+<g transform="translate(626 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.815s"/>
+</g>
+<g transform="translate(626 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.830s"/>
+</g>
+<g transform="translate(626 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.845s"/>
+</g>
+<g transform="translate(626 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.860s"/>
+</g>
+<g transform="translate(626 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.875s"/>
+</g>
+<g transform="translate(626 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.890s"/>
+</g>
+<g transform="translate(640 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.820s"/>
+</g>
+<g transform="translate(640 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.835s"/>
+</g>
+<g transform="translate(640 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.850s"/>
+</g>
+<g transform="translate(640 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.865s"/>
+</g>
+<g transform="translate(640 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.880s"/>
+</g>
+<g transform="translate(640 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.895s"/>
+</g>
+<g transform="translate(640 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.910s"/>
+</g>
+<g transform="translate(654 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.840s"/>
+</g>
+<g transform="translate(654 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.855s"/>
+</g>
+<g transform="translate(654 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.870s"/>
+</g>
+<g transform="translate(654 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.885s"/>
+</g>
+<g transform="translate(654 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.900s"/>
+</g>
+<g transform="translate(654 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.915s"/>
+</g>
+<g transform="translate(654 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.930s"/>
+</g>
+<g transform="translate(668 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.860s"/>
+</g>
+<g transform="translate(668 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.875s"/>
+</g>
+<g transform="translate(668 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.890s"/>
+</g>
+<g transform="translate(668 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.905s"/>
+</g>
+<g transform="translate(668 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.920s"/>
+</g>
+<g transform="translate(668 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.935s"/>
+</g>
+<g transform="translate(668 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.950s"/>
+</g>
+<text x="682" y="72" fill="#c3a7a9" font-size="13">Nov</text>
+<g transform="translate(682 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.880s"/>
+</g>
+<g transform="translate(682 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.895s"/>
+</g>
+<g transform="translate(682 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.910s"/>
+</g>
+<g transform="translate(682 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.925s"/>
+</g>
+<g transform="translate(682 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.940s"/>
+</g>
+<g transform="translate(682 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.955s"/>
+</g>
+<g transform="translate(682 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.970s"/>
+</g>
+<g transform="translate(696 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.900s"/>
+</g>
+<g transform="translate(696 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.915s"/>
+</g>
+<g transform="translate(696 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.930s"/>
+</g>
+<g transform="translate(696 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.945s"/>
+</g>
+<g transform="translate(696 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.960s"/>
+</g>
+<g transform="translate(696 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.975s"/>
+</g>
+<g transform="translate(696 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.990s"/>
+</g>
+<g transform="translate(710 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.920s"/>
+</g>
+<g transform="translate(710 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.935s"/>
+</g>
+<g transform="translate(710 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.950s"/>
+</g>
+<g transform="translate(710 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.965s"/>
+</g>
+<g transform="translate(710 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.980s"/>
+</g>
+<g transform="translate(710 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.995s"/>
+</g>
+<g transform="translate(710 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.010s"/>
+</g>
+<g transform="translate(724 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.940s"/>
+</g>
+<g transform="translate(724 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.955s"/>
+</g>
+<g transform="translate(724 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.970s"/>
+</g>
+<g transform="translate(724 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.985s"/>
+</g>
+<g transform="translate(724 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.000s"/>
+</g>
+<g transform="translate(724 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.015s"/>
+</g>
+<g transform="translate(724 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.030s"/>
+</g>
+<g transform="translate(738 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.960s"/>
+</g>
+<g transform="translate(738 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.975s"/>
+</g>
+<g transform="translate(738 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.990s"/>
+</g>
+<g transform="translate(738 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ff7079" style="animation-delay:1.005s"/>
+</g>
+<g transform="translate(738 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#ff7079" style="animation-delay:1.020s"/>
+</g>
+<g transform="translate(738 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.035s"/>
+</g>
+<g transform="translate(738 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.050s"/>
+</g>
+<text x="752" y="72" fill="#c3a7a9" font-size="13">Dec</text>
+<g transform="translate(752 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.980s"/>
+</g>
+<g transform="translate(752 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.995s"/>
+</g>
+<g transform="translate(752 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:1.010s"/>
+</g>
+<g transform="translate(752 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.025s"/>
+</g>
+<g transform="translate(752 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.040s"/>
+</g>
+<g transform="translate(752 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.055s"/>
+</g>
+<g transform="translate(752 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.070s"/>
+</g>
+<g transform="translate(766 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.000s"/>
+</g>
+<g transform="translate(766 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.015s"/>
+</g>
+<g transform="translate(766 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.030s"/>
+</g>
+<g transform="translate(766 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.045s"/>
+</g>
+<g transform="translate(766 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.060s"/>
+</g>
+<g transform="translate(766 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.075s"/>
+</g>
+<g transform="translate(766 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.090s"/>
+</g>
+<g transform="translate(780 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.020s"/>
+</g>
+<g transform="translate(780 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.035s"/>
+</g>
+<g transform="translate(780 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:1.050s"/>
+</g>
+<g transform="translate(780 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.065s"/>
+</g>
+<g transform="translate(780 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.080s"/>
+</g>
+<g transform="translate(780 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.095s"/>
+</g>
+<g transform="translate(780 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:1.110s"/>
+</g>
+<g transform="translate(794 90)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.040s"/>
+</g>
+<g transform="translate(794 106)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.055s"/>
+</g>
+<g transform="translate(794 122)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.070s"/>
+</g>
+<g transform="translate(794 138)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.085s"/>
+</g>
+<g transform="translate(794 154)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.100s"/>
+</g>
+<g transform="translate(794 170)">
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.115s"/>
+</g>
+<g transform="translate(794 186)">
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:1.130s"/>
+</g>
+<text x="34" y="116" fill="#c3a7a9" font-size="12">Mon</text>
+<text x="34" y="148" fill="#c3a7a9" font-size="12">Wed</text>
+<text x="34" y="180" fill="#c3a7a9" font-size="12">Fri</text>
+<text x="66" y="223" font-size="13" fill="#c3a7a9">The moving highlight marks the longest streak</text></g></svg>

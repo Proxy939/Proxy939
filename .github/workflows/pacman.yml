@@ -18,7 +18,7 @@ jobs:
       - run: python3 .github/generate-contributions.py
       - name: Commit updated calendar
         run: |
-          git add assets/contributions.svg
+          git add assets/contributions.svg assets/contributions-static.svg
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh contribution calendar"
           git push

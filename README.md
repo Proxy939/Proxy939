@@ -6,7 +6,7 @@
 
 <p><img src="assets/stats.svg" width="100%" alt="Public original repository stats and primary language distribution."></p>
 
-<p><img src="assets/contributions.svg" width="100%" alt="Contribution calendar with a sweeping red block reveal, an animated longest-streak highlight, and current and longest streak totals."></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/contributions-static.svg"><img src="assets/contributions.svg" width="100%" alt="Contribution calendar with a sweeping red block reveal, an animated longest-streak highlight, and current and longest streak totals."></picture></p>
 
 <p><img src="assets/projects.svg" width="100%" alt="Projects"></p>
 

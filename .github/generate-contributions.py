@@ -108,4 +108,7 @@ for day, (level, _) in days.items():
 for row, label in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
     svg.append(f'<text x="34" y="{100 + row * 16}" fill="#c3a7a9" font-size="12">{label}</text>')
 svg.append('<text x="66" y="223" font-size="13" fill="#c3a7a9">The moving highlight marks the longest streak</text></g></svg>')
-Path("assets/contributions.svg").write_text("\n".join(svg) + "\n", encoding="utf-8")
+animated = "\n".join(svg) + "\n"
+Path("assets/contributions.svg").write_text(animated, encoding="utf-8")
+static = re.sub(r"<style>.*?</style>", "", animated, count=1, flags=re.S)
+Path("assets/contributions-static.svg").write_text(static, encoding="utf-8")
