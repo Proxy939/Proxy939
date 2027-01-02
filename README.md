@@ -8,17 +8,8 @@
 
 <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-calendar-static.svg"><img src="assets/activity-calendar.svg" width="100%" alt="Contribution calendar with a sweeping block reveal and cycling colors, and current and longest streak totals."></picture></p>
 
-## Open-source contributions
-
 <!-- open-source:start -->
-[18 merged pull requests](https://github.com/pulls?q=author%3AProxy939+is%3Apr+is%3Amerged+is%3Apublic+-user%3AProxy939) in public repositories owned by others.
-
-- [`srpadmanabhuni/agentest#1932`](https://github.com/srpadmanabhuni/agentest/pull/1932) — fix(MA-007): require attribution for conflicting writes
-- [`srpadmanabhuni/agentest#1931`](https://github.com/srpadmanabhuni/agentest/pull/1931) — fix(MA-012): ignore writes without agent attribution
-- [`srpadmanabhuni/agentest#1966`](https://github.com/srpadmanabhuni/agentest/pull/1966) — fix(cli): honor timeout for HTTP probe discovery
-- [`srpadmanabhuni/agentest#1934`](https://github.com/srpadmanabhuni/agentest/pull/1934) — fix(cli): preserve agent names in verdict diffs
-- [`srpadmanabhuni/agentest#1933`](https://github.com/srpadmanabhuni/agentest/pull/1933) — fix(cli): handle unreadable import mapping paths
-- [`srpadmanabhuni/agentest#1935`](https://github.com/srpadmanabhuni/agentest/pull/1935) — fix(cli): handle verdict diff JSON output errors
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/open-source-static.svg"><img src="assets/open-source.svg" width="100%" alt="Open-source contributions: om-shankhpal/Trade-Vault, srpadmanabhuni/agentest"></picture></p>
 <!-- open-source:end -->
 
 <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/theme/projects-static.svg"><img src="assets/theme/projects.svg" width="100%" alt="Projects"></picture></p>

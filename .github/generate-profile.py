@@ -137,20 +137,35 @@ svg('stats',1040,291,stats)
 
 
 query = f"author:{login} is:pr is:merged is:public -user:{login}"
-params = urlencode({"q": query, "sort": "updated", "per_page": 6})
-merged = github(f"search/issues?{params}")
-if merged["incomplete_results"]:
-    raise ValueError("GitHub returned incomplete open-source contribution results")
+repositories = set()
+for page in range(1, 11):
+    params = urlencode({"q": query, "per_page": 100, "page": page})
+    merged = github(f"search/issues?{params}")
+    if merged["incomplete_results"] or merged["total_count"] > 1000:
+        raise ValueError("GitHub returned incomplete open-source contribution results")
+    for pr in merged["items"]:
+        repository = pr["repository_url"].removeprefix("https://api.github.com/repos/")
+        if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository):
+            raise ValueError("Unexpected pull request repository")
+        repositories.add(repository)
+    if page * 100 >= merged["total_count"]:
+        break
 
-links = []
-for pr in merged["items"]:
-    repository = pr["repository_url"].removeprefix("https://api.github.com/repos/")
-    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository):
-        raise ValueError("Unexpected pull request repository")
-    number = int(pr["number"])
-    title = escape(" ".join(pr["title"].split()))
-    title = "".join(f"&#{ord(char)};" if char in "*_[]~`|" else char for char in title)
-    links.append(f'- [`{repository}#{number}`](https://github.com/{repository}/pull/{number}) — {title}')
+names = sorted(repositories, key=str.casefold)
+body = [heading("open-source contributions")]
+for index, name in enumerate(names):
+    y = 57 + index * 52
+    body.append(f'<g class="repo-row" style="animation-delay:{index * .12:.2f}s">')
+    body.append(rect(34, y, 972, 42, "#221317", 8))
+    body.append(rect(50, y + 16, 10, 10, red))
+    body.append(label(73, y + 27, name, min(22, int(1480 / len(name))), ink, True))
+    body.append("</g>")
+svg("open-source", 1040, 72 + 52 * len(names), body, """.repo-row { animation:repo-pulse 4s ease-in-out infinite; }
+@keyframes repo-pulse {
+    0%, 36%, 100% { opacity:1; transform:translateY(0); }
+    18% { opacity:.8; transform:translateY(-2px); }
+}
+""")
 
 readme = Path("README.md")
 content = readme.read_text(encoding="utf-8")
@@ -158,11 +173,9 @@ start = "<!-- open-source:start -->"
 end = "<!-- open-source:end -->"
 before, _ = content.split(start, 1)
 _, after = content.split(end, 1)
-if links:
-    label = "pull request" if merged["total_count"] == 1 else "pull requests"
-    search_url = "https://github.com/pulls?" + urlencode({"q": query})
-    summary = f'[{merged["total_count"]:,} merged {label}]({search_url}) in public repositories owned by others.'
-    section = summary + "\n\n" + "\n".join(links)
-else:
-    section = "No merged pull requests in other public repositories yet."
-readme.write_text(before + start + "\n" + section + "\n" + end + after, encoding="utf-8")
+alt = escape("Open-source contributions: " + ", ".join(names), quote=True)
+panel = (
+    '<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/open-source-static.svg">'
+    f'<img src="assets/open-source.svg" width="100%" alt="{alt}"></picture></p>'
+)
+readme.write_text(before + start + "\n" + panel + "\n" + end + after, encoding="utf-8")
