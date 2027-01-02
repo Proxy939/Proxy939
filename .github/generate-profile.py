@@ -1,8 +1,9 @@
 from pathlib import Path
 from collections import Counter
 from html import escape
-import json, math, os
+import json, math, os, re
 from io import BytesIO
+from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 from profile_theme import write_panel
@@ -133,3 +134,35 @@ for i,(name,count) in enumerate(buckets):
     stats += [rect(830,70+30*i,11,11,colors[i]),label(848,80+30*i,name,16,bold=True),label(974,80+30*i,f'{100*count/counts.total():.0f}%',15,muted)]
 stats.append(label(650,268,'Primary language per original repo',15,muted))
 svg('stats',1040,291,stats)
+
+
+query = f"author:{login} is:pr is:merged is:public -user:{login}"
+params = urlencode({"q": query, "sort": "updated", "per_page": 6})
+merged = github(f"search/issues?{params}")
+if merged["incomplete_results"]:
+    raise ValueError("GitHub returned incomplete open-source contribution results")
+
+links = []
+for pr in merged["items"]:
+    repository = pr["repository_url"].removeprefix("https://api.github.com/repos/")
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository):
+        raise ValueError("Unexpected pull request repository")
+    number = int(pr["number"])
+    title = escape(" ".join(pr["title"].split()))
+    title = "".join(f"&#{ord(char)};" if char in "*_[]~`|" else char for char in title)
+    links.append(f'- [`{repository}#{number}`](https://github.com/{repository}/pull/{number}) — {title}')
+
+readme = Path("README.md")
+content = readme.read_text(encoding="utf-8")
+start = "<!-- open-source:start -->"
+end = "<!-- open-source:end -->"
+before, _ = content.split(start, 1)
+_, after = content.split(end, 1)
+if links:
+    label = "pull request" if merged["total_count"] == 1 else "pull requests"
+    search_url = "https://github.com/pulls?" + urlencode({"q": query})
+    summary = f'[{merged["total_count"]:,} merged {label}]({search_url}) in public repositories owned by others.'
+    section = summary + "\n\n" + "\n".join(links)
+else:
+    section = "No merged pull requests in other public repositories yet."
+readme.write_text(before + start + "\n" + section + "\n" + end + after, encoding="utf-8")
