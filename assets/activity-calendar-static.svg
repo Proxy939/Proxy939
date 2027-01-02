@@ -18,7 +18,7 @@
 <text x="58" y="37" font-size="23" font-weight="bold">streak</text>
 <path d="M830 27v192" stroke="#482026"/>
 
-<text x="854" y="53" font-weight="bold" font-size="25">3,224</text><text x="854" y="76" font-size="14" fill="#c3a7a9">contributions shown</text>
+<text x="854" y="53" font-weight="bold" font-size="25">3,226</text><text x="854" y="76" font-size="14" fill="#c3a7a9">contributions shown</text>
 <text x="854" y="111" font-weight="bold" font-size="25">27 days</text><text x="854" y="134" font-size="14" fill="#c3a7a9">current streak</text>
 <text x="854" y="169" font-weight="bold" font-size="25">65 days</text><text x="854" y="192" font-size="14" fill="#c3a7a9">longest streak</text>
 <text x="854" y="214" font-size="13" fill="#c3a7a9">Dec 30 – Mar 04</text>
@@ -775,7 +775,7 @@
 <text x="794" y="72" fill="#c3a7a9" font-size="13">Jan</text>
 <g transform="translate(794 170)" data-date="2027-01-01" data-level="1" data-count="12"><title>2027-01-01: 12 contributions</title><g class="tile" style="animation-delay:1.115s"><rect width="12" height="12" rx="2" fill="#711927"/>
 </g></g>
-<g transform="translate(794 186)" data-date="2027-01-02" data-level="3" data-count="34"><title>2027-01-02: 34 contributions</title><g class="tile" style="animation-delay:1.130s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
+<g transform="translate(794 186)" data-date="2027-01-02" data-level="3" data-count="36"><title>2027-01-02: 36 contributions</title><g class="tile" style="animation-delay:1.130s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
 </g></g>
 <text x="34" y="116" fill="#c3a7a9" font-size="12">Mon</text>
 <text x="34" y="148" fill="#c3a7a9" font-size="12">Wed</text>
