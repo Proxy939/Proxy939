@@ -1,31 +1,28 @@
-<img src="assets/banner.svg" width="100%" alt="Aaradhy Patil, AI and full-stack developer">
+<p><img src="assets/banner.svg" width="100%" alt="Aaradhy, @Proxy939. Solo Leveling irl."></p>
 
-[Portfolio](https://aaradhypatil.vercel.app/) / [GitHub](https://github.com/Proxy939)
+<p><img src="assets/about.svg" width="100%" alt="About Aaradhy. Computer engineering student building AI and full-stack software, including Pipeline Builder, AstraShield, and Kizuna."></p>
 
-## ▪ About
+<p><img src="assets/stack.svg" width="100%" alt="Stack: Python, JavaScript, TypeScript, Kotlin, HTML, CSS, Solidity, Shell, GLSL, C++, Jupyter, C, Go Template, and Rust."></p>
 
-Computer engineering student building AI and full-stack projects. I’m interested in how software can bridge human logic and machine intelligence, and I learn by building.
+<p><img src="assets/stats.svg" width="100%" alt="Public original repository stats and primary language distribution."></p>
 
-```text
-git log --oneline
-  * AstraShield       Orbital collision avoidance and risk scoring
-  * pipeline-builder Visual data workflows with step-by-step tracing
-  * Kizuna           Real-time anime video upscaling
-```
+<p><img src="assets/contributions.svg" width="100%" alt="Contribution calendar with rising red blocks and current and longest streaks."></p>
 
-## ▪ Stack
+<p><img src="assets/projects.svg" width="100%" alt="Projects"></p>
 
-`Python` · `TypeScript` · `JavaScript` · `Kotlin` · `HTML/CSS`
+<p>
+<a href="https://github.com/Proxy939/Recursia-Dx-ML"><img src="assets/recursia.svg" width="49%" alt="Recursia-Dx-ML, explainable AI for digital pathology"></a>
+<a href="https://github.com/Proxy939/GigaPath-AI-WSI-Breast-Cancer-Lesion-Analysis"><img src="assets/gigapath.svg" width="49%" alt="GigaPath AI, breast cancer lesion analysis"></a>
+</p>
 
-## ▪ Contribution activity
+<p>
+<a href="https://github.com/Proxy939/pipeline-builder"><img src="assets/pipeline.svg" width="49%" alt="Pipeline Builder, visual data pipelines"></a>
+<a href="https://github.com/Proxy939/AstraShield"><img src="assets/astra.svg" width="49%" alt="AstraShield, orbital collision risk scoring"></a>
+</p>
 
-<img src="assets/contributions.svg" width="100%" alt="GitHub contribution calendar. Red blocks rise and fall in a wave, with brighter blocks showing more activity.">
+<p align="center">
+<a href="https://github.com/Proxy939"><img src="assets/github-link.svg" width="23%" alt="GitHub"></a>
+<a href="https://aaradhypatil.vercel.app/"><img src="assets/website-link.svg" width="23%" alt="Website"></a>
+</p>
 
-## ▪ Selected projects
-
-| Project | What it does |
-| --- | --- |
-| [AstraShield](https://github.com/Proxy939/AstraShield) | Visualizes satellite orbits and scores potential collisions. |
-| [Pipeline Builder](https://github.com/Proxy939/pipeline-builder) | Builds and simulates data pipelines on a visual canvas. |
-| [Kizuna](https://github.com/Proxy939/Kizuna--Anime-4K-Upscaler) | Upscales anime video in real time. |
-| [EmPay](https://github.com/Proxy939/EmPay) | Manages employee records, payroll, and HR metrics. |
+<p><img src="assets/footer.svg" width="100%" alt="Git push origin main. Everything up to date."></p>
