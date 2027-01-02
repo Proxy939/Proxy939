@@ -1,6 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="249" viewBox="0 0 1040 249" role="img" aria-labelledby="title">
 <title id="title">GitHub contribution streak</title>
-<style>.still { display:none } @media(prefers-reduced-motion:reduce) { .lift { display:none } .still { display:inline } }</style>
+<style>
+.tile { transform-box:fill-box; transform-origin:center; animation:reveal 6s both infinite; }
+.highlight { animation:streak 6s both infinite; }
+@keyframes reveal {
+    0%, 100% { opacity:.04; transform:translateY(4px) scale(.32) }
+    8% { opacity:1; transform:translateY(-2px) scale(1) }
+    14%, 70% { opacity:1; transform:translateY(0) scale(1) }
+    79% { opacity:.04; transform:translateY(3px) scale(.35) }
+}
+@keyframes streak {
+    0%, 100% { opacity:0 }
+    7%, 51% { opacity:.95 }
+    65% { opacity:0 }
+}
+@media(prefers-reduced-motion:reduce) {
+    .tile, .highlight { animation:none }
+    .highlight { opacity:.85 }
+}
+</style>
 <rect x=".5" y=".5" width="1039" height="248" rx="17" fill="#12090c" stroke="#482026"/>
 <rect x="34" y="24" width="12" height="12" rx="2" fill="#ff484f"/>
 <g font-family="ui-monospace,Consolas,monospace" fill="#f3e6e5">
@@ -13,2193 +31,1196 @@
 <text x="854" y="214" font-size="13" fill="#c3a7a9">Dec 30 – Mar 04</text>
 <text x="66" y="72" fill="#c3a7a9" font-size="13">Dec</text>
 <g transform="translate(66 90)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.000s"/>
 </g>
 <g transform="translate(66 106)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.015s"/>
 </g>
 <g transform="translate(66 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.122s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.030s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.030s"/>
 </g>
 <g transform="translate(66 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.183s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.045s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.045s"/>
 </g>
 <g transform="translate(66 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.244s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.060s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.060s"/>
 </g>
 <g transform="translate(66 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.305s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.075s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.075s"/>
 </g>
 <g transform="translate(66 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.366s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.090s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.090s"/>
 </g>
 <text x="80" y="72" fill="#c3a7a9" font-size="13">Jan</text>
 <g transform="translate(80 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.049s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.020s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.020s"/>
 </g>
 <g transform="translate(80 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.110s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.035s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.035s"/>
 </g>
 <g transform="translate(80 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.171s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.050s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.050s"/>
 </g>
 <g transform="translate(80 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.232s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.065s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.065s"/>
 </g>
 <g transform="translate(80 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.293s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.080s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.080s"/>
 </g>
 <g transform="translate(80 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.354s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.095s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.095s"/>
 </g>
 <g transform="translate(80 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.415s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.110s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.110s"/>
 </g>
 <g transform="translate(94 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.098s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.040s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.040s"/>
 </g>
 <g transform="translate(94 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.159s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.055s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.055s"/>
 </g>
 <g transform="translate(94 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.220s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.070s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.070s"/>
 </g>
 <g transform="translate(94 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.281s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.085s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.085s"/>
 </g>
 <g transform="translate(94 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.342s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.100s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.100s"/>
 </g>
 <g transform="translate(94 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.403s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.115s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.115s"/>
 </g>
 <g transform="translate(94 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.464s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.130s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.130s"/>
 </g>
 <g transform="translate(108 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ea3349" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ea3349" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.147s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.060s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.060s"/>
 </g>
 <g transform="translate(108 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.208s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.075s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.075s"/>
 </g>
 <g transform="translate(108 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ea3349" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ea3349" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.269s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.090s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.090s"/>
 </g>
 <g transform="translate(108 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.330s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.105s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.105s"/>
 </g>
 <g transform="translate(108 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.391s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.120s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.120s"/>
 </g>
 <g transform="translate(108 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.452s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.135s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.135s"/>
 </g>
 <g transform="translate(108 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.513s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.150s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.150s"/>
 </g>
 <g transform="translate(122 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.196s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.080s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.080s"/>
 </g>
 <g transform="translate(122 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.257s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.095s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.095s"/>
 </g>
 <g transform="translate(122 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.318s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.110s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.110s"/>
 </g>
 <g transform="translate(122 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.379s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.125s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.125s"/>
 </g>
 <g transform="translate(122 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.440s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.140s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.140s"/>
 </g>
 <g transform="translate(122 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.501s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.155s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.155s"/>
 </g>
 <g transform="translate(122 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.562s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.170s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.170s"/>
 </g>
 <text x="136" y="72" fill="#c3a7a9" font-size="13">Feb</text>
 <g transform="translate(136 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ff7079" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ff7079" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.245s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ff7079" style="animation-delay:0.100s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.100s"/>
 </g>
 <g transform="translate(136 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.306s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.115s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.115s"/>
 </g>
 <g transform="translate(136 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.367s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.130s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.130s"/>
 </g>
 <g transform="translate(136 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.428s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.145s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.145s"/>
 </g>
 <g transform="translate(136 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.489s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.160s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.160s"/>
 </g>
 <g transform="translate(136 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.550s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.175s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.175s"/>
 </g>
 <g transform="translate(136 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.611s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.190s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.190s"/>
 </g>
 <g transform="translate(150 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.294s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.120s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.120s"/>
 </g>
 <g transform="translate(150 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.355s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.135s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.135s"/>
 </g>
 <g transform="translate(150 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.416s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.150s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.150s"/>
 </g>
 <g transform="translate(150 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.477s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.165s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.165s"/>
 </g>
 <g transform="translate(150 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.538s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.180s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.180s"/>
 </g>
 <g transform="translate(150 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.599s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.195s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.195s"/>
 </g>
 <g transform="translate(150 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ea3349" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ea3349" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.660s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.210s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.210s"/>
 </g>
 <g transform="translate(164 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.343s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.140s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.140s"/>
 </g>
 <g transform="translate(164 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.404s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.155s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.155s"/>
 </g>
 <g transform="translate(164 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.465s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.170s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.170s"/>
 </g>
 <g transform="translate(164 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.526s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.185s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.185s"/>
 </g>
 <g transform="translate(164 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.587s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.200s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.200s"/>
 </g>
 <g transform="translate(164 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.648s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.215s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.215s"/>
 </g>
 <g transform="translate(164 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.709s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.230s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.230s"/>
 </g>
 <g transform="translate(178 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.392s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.160s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.160s"/>
 </g>
 <g transform="translate(178 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.453s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.175s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.175s"/>
 </g>
 <g transform="translate(178 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.514s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.190s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.190s"/>
 </g>
 <g transform="translate(178 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.575s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.205s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.205s"/>
 </g>
 <g transform="translate(178 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.636s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.220s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.220s"/>
 </g>
 <g transform="translate(178 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.697s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.235s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.235s"/>
 </g>
 <g transform="translate(178 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.758s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.250s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.250s"/>
 </g>
 <text x="192" y="72" fill="#c3a7a9" font-size="13">Mar</text>
 <g transform="translate(192 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.441s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.180s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.180s"/>
 </g>
 <g transform="translate(192 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.502s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.195s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.195s"/>
 </g>
 <g transform="translate(192 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.563s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.210s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.210s"/>
 </g>
 <g transform="translate(192 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927" stroke="#ffb7b8" stroke-width=".8"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.624s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.225s"/>
+<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.225s"/>
 </g>
 <g transform="translate(192 154)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.240s"/>
 </g>
 <g transform="translate(192 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.746s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.255s"/>
 </g>
 <g transform="translate(192 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.807s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.270s"/>
 </g>
 <g transform="translate(206 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.490s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.200s"/>
 </g>
 <g transform="translate(206 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.551s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.215s"/>
 </g>
 <g transform="translate(206 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.612s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.230s"/>
 </g>
 <g transform="translate(206 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.673s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.245s"/>
 </g>
 <g transform="translate(206 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.734s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.260s"/>
 </g>
 <g transform="translate(206 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.795s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.275s"/>
 </g>
 <g transform="translate(206 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.856s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.290s"/>
 </g>
 <g transform="translate(220 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ea3349"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ea3349"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.539s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.220s"/>
 </g>
 <g transform="translate(220 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.600s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.235s"/>
 </g>
 <g transform="translate(220 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.661s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.250s"/>
 </g>
 <g transform="translate(220 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.722s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.265s"/>
 </g>
 <g transform="translate(220 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.783s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.280s"/>
 </g>
 <g transform="translate(220 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.844s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.295s"/>
 </g>
 <g transform="translate(220 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.905s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.310s"/>
 </g>
 <g transform="translate(234 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.588s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.240s"/>
 </g>
 <g transform="translate(234 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.649s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.255s"/>
 </g>
 <g transform="translate(234 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.710s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.270s"/>
 </g>
 <g transform="translate(234 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.771s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.285s"/>
 </g>
 <g transform="translate(234 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.832s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.300s"/>
 </g>
 <g transform="translate(234 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.893s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.315s"/>
 </g>
 <g transform="translate(234 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.954s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.330s"/>
 </g>
 <g transform="translate(248 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.637s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.260s"/>
 </g>
 <g transform="translate(248 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.698s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.275s"/>
 </g>
 <g transform="translate(248 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.759s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.290s"/>
 </g>
 <g transform="translate(248 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.820s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.305s"/>
 </g>
 <g transform="translate(248 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.881s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.320s"/>
 </g>
 <g transform="translate(248 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.942s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.335s"/>
 </g>
 <g transform="translate(248 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.003s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.350s"/>
 </g>
 <text x="262" y="72" fill="#c3a7a9" font-size="13">Apr</text>
 <g transform="translate(262 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.686s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.280s"/>
 </g>
 <g transform="translate(262 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.747s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.295s"/>
 </g>
 <g transform="translate(262 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.808s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.310s"/>
 </g>
 <g transform="translate(262 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.869s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.325s"/>
 </g>
 <g transform="translate(262 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.930s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.340s"/>
 </g>
 <g transform="translate(262 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.991s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.355s"/>
 </g>
 <g transform="translate(262 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.052s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.370s"/>
 </g>
 <g transform="translate(276 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.735s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.300s"/>
 </g>
 <g transform="translate(276 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.796s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.315s"/>
 </g>
 <g transform="translate(276 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.857s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.330s"/>
 </g>
 <g transform="translate(276 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.918s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.345s"/>
 </g>
 <g transform="translate(276 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.979s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.360s"/>
 </g>
 <g transform="translate(276 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.040s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.375s"/>
 </g>
 <g transform="translate(276 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.101s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.390s"/>
 </g>
 <g transform="translate(290 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.784s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.320s"/>
 </g>
 <g transform="translate(290 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.845s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.335s"/>
 </g>
 <g transform="translate(290 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.906s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.350s"/>
 </g>
 <g transform="translate(290 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.967s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.365s"/>
 </g>
 <g transform="translate(290 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.028s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.380s"/>
 </g>
 <g transform="translate(290 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ea3349"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ea3349"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.089s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.395s"/>
 </g>
 <g transform="translate(290 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.150s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.410s"/>
 </g>
 <g transform="translate(304 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.833s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.340s"/>
 </g>
 <g transform="translate(304 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.894s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.355s"/>
 </g>
 <g transform="translate(304 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.955s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.370s"/>
 </g>
 <g transform="translate(304 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.016s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.385s"/>
 </g>
 <g transform="translate(304 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.077s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.400s"/>
 </g>
 <g transform="translate(304 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.138s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.415s"/>
 </g>
 <g transform="translate(304 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.199s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.430s"/>
 </g>
 <text x="318" y="72" fill="#c3a7a9" font-size="13">May</text>
 <g transform="translate(318 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.882s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.360s"/>
 </g>
 <g transform="translate(318 106)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.375s"/>
 </g>
 <g transform="translate(318 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.004s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.390s"/>
 </g>
 <g transform="translate(318 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.065s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.405s"/>
 </g>
 <g transform="translate(318 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.126s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.420s"/>
 </g>
 <g transform="translate(318 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.187s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.435s"/>
 </g>
 <g transform="translate(318 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.248s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.450s"/>
 </g>
 <g transform="translate(332 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.931s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.380s"/>
 </g>
 <g transform="translate(332 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.992s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.395s"/>
 </g>
 <g transform="translate(332 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.053s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.410s"/>
 </g>
 <g transform="translate(332 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.114s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.425s"/>
 </g>
 <g transform="translate(332 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.175s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.440s"/>
 </g>
 <g transform="translate(332 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.236s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.455s"/>
 </g>
 <g transform="translate(332 186)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.470s"/>
 </g>
 <g transform="translate(346 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-0.980s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.400s"/>
 </g>
 <g transform="translate(346 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.041s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.415s"/>
 </g>
 <g transform="translate(346 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.102s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.430s"/>
 </g>
 <g transform="translate(346 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.163s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.445s"/>
 </g>
 <g transform="translate(346 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.224s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.460s"/>
 </g>
 <g transform="translate(346 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.285s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.475s"/>
 </g>
 <g transform="translate(346 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.346s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.490s"/>
 </g>
 <g transform="translate(360 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.029s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.420s"/>
 </g>
 <g transform="translate(360 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.090s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.435s"/>
 </g>
 <g transform="translate(360 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.151s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.450s"/>
 </g>
 <g transform="translate(360 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.212s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.465s"/>
 </g>
 <g transform="translate(360 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.273s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.480s"/>
 </g>
 <g transform="translate(360 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.334s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.495s"/>
 </g>
 <g transform="translate(360 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.395s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.510s"/>
 </g>
 <g transform="translate(374 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.078s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.440s"/>
 </g>
 <g transform="translate(374 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.139s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.455s"/>
 </g>
 <g transform="translate(374 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.200s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.470s"/>
 </g>
 <g transform="translate(374 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.261s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.485s"/>
 </g>
 <g transform="translate(374 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.322s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.500s"/>
 </g>
 <g transform="translate(374 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.383s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.515s"/>
 </g>
 <g transform="translate(374 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.444s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.530s"/>
 </g>
 <text x="388" y="72" fill="#c3a7a9" font-size="13">Jun</text>
 <g transform="translate(388 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.127s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.460s"/>
 </g>
 <g transform="translate(388 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ea3349"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ea3349"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.188s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.475s"/>
 </g>
 <g transform="translate(388 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ff7079"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ff7079"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.249s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ff7079" style="animation-delay:0.490s"/>
 </g>
 <g transform="translate(388 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ea3349"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ea3349"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.310s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.505s"/>
 </g>
 <g transform="translate(388 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.371s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.520s"/>
 </g>
 <g transform="translate(388 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.432s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.535s"/>
 </g>
 <g transform="translate(388 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.493s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.550s"/>
 </g>
 <g transform="translate(402 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.176s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.480s"/>
 </g>
 <g transform="translate(402 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ea3349"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ea3349"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.237s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.495s"/>
 </g>
 <g transform="translate(402 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ea3349"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ea3349"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.298s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.510s"/>
 </g>
 <g transform="translate(402 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.359s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.525s"/>
 </g>
 <g transform="translate(402 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ea3349"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ea3349"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.420s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.540s"/>
 </g>
 <g transform="translate(402 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.481s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.555s"/>
 </g>
 <g transform="translate(402 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.542s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.570s"/>
 </g>
 <g transform="translate(416 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.225s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.500s"/>
 </g>
 <g transform="translate(416 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.286s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.515s"/>
 </g>
 <g transform="translate(416 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.347s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.530s"/>
 </g>
 <g transform="translate(416 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.408s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.545s"/>
 </g>
 <g transform="translate(416 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.469s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.560s"/>
 </g>
 <g transform="translate(416 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.530s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.575s"/>
 </g>
 <g transform="translate(416 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.591s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.590s"/>
 </g>
 <g transform="translate(430 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.274s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.520s"/>
 </g>
 <g transform="translate(430 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.335s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.535s"/>
 </g>
 <g transform="translate(430 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.396s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.550s"/>
 </g>
 <g transform="translate(430 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.457s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.565s"/>
 </g>
 <g transform="translate(430 154)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.580s"/>
 </g>
 <g transform="translate(430 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.579s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.595s"/>
 </g>
 <g transform="translate(430 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ea3349"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ea3349"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.640s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.610s"/>
 </g>
 <text x="444" y="72" fill="#c3a7a9" font-size="13">Jul</text>
 <g transform="translate(444 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.323s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.540s"/>
 </g>
 <g transform="translate(444 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.384s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.555s"/>
 </g>
 <g transform="translate(444 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.445s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.570s"/>
 </g>
 <g transform="translate(444 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.506s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.585s"/>
 </g>
 <g transform="translate(444 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.567s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.600s"/>
 </g>
 <g transform="translate(444 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.628s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.615s"/>
 </g>
 <g transform="translate(444 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.689s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.630s"/>
 </g>
 <g transform="translate(458 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.372s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.560s"/>
 </g>
 <g transform="translate(458 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.433s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.575s"/>
 </g>
 <g transform="translate(458 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.494s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.590s"/>
 </g>
 <g transform="translate(458 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.555s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.605s"/>
 </g>
 <g transform="translate(458 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.616s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.620s"/>
 </g>
 <g transform="translate(458 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.677s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.635s"/>
 </g>
 <g transform="translate(458 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.738s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.650s"/>
 </g>
 <g transform="translate(472 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.421s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.580s"/>
 </g>
 <g transform="translate(472 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.482s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.595s"/>
 </g>
 <g transform="translate(472 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.543s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.610s"/>
 </g>
 <g transform="translate(472 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.604s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.625s"/>
 </g>
 <g transform="translate(472 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.665s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.640s"/>
 </g>
 <g transform="translate(472 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.726s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.655s"/>
 </g>
 <g transform="translate(472 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.787s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.670s"/>
 </g>
 <g transform="translate(486 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.470s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.600s"/>
 </g>
 <g transform="translate(486 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.531s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.615s"/>
 </g>
 <g transform="translate(486 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ff7079"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ff7079"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.592s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ff7079" style="animation-delay:0.630s"/>
 </g>
 <g transform="translate(486 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.653s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.645s"/>
 </g>
 <g transform="translate(486 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.714s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.660s"/>
 </g>
 <g transform="translate(486 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.775s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.675s"/>
 </g>
 <g transform="translate(486 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.836s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.690s"/>
 </g>
 <text x="500" y="72" fill="#c3a7a9" font-size="13">Aug</text>
 <g transform="translate(500 90)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.620s"/>
 </g>
 <g transform="translate(500 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.580s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.635s"/>
 </g>
 <g transform="translate(500 122)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.650s"/>
 </g>
 <g transform="translate(500 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.702s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.665s"/>
 </g>
 <g transform="translate(500 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.763s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.680s"/>
 </g>
 <g transform="translate(500 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.824s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.695s"/>
 </g>
 <g transform="translate(500 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.885s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.710s"/>
 </g>
 <g transform="translate(514 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.568s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.640s"/>
 </g>
 <g transform="translate(514 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.629s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.655s"/>
 </g>
 <g transform="translate(514 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.690s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.670s"/>
 </g>
 <g transform="translate(514 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.751s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.685s"/>
 </g>
 <g transform="translate(514 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.812s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.700s"/>
 </g>
 <g transform="translate(514 170)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.715s"/>
 </g>
 <g transform="translate(514 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.934s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.730s"/>
 </g>
 <g transform="translate(528 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.617s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.660s"/>
 </g>
 <g transform="translate(528 106)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.675s"/>
 </g>
 <g transform="translate(528 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.739s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.690s"/>
 </g>
 <g transform="translate(528 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.800s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.705s"/>
 </g>
 <g transform="translate(528 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.861s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.720s"/>
 </g>
 <g transform="translate(528 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.922s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.735s"/>
 </g>
 <g transform="translate(528 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.983s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.750s"/>
 </g>
 <g transform="translate(542 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.666s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.680s"/>
 </g>
 <g transform="translate(542 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.727s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.695s"/>
 </g>
 <g transform="translate(542 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.788s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.710s"/>
 </g>
 <g transform="translate(542 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.849s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.725s"/>
 </g>
 <g transform="translate(542 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.910s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.740s"/>
 </g>
 <g transform="translate(542 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.971s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.755s"/>
 </g>
 <g transform="translate(542 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.032s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.770s"/>
 </g>
 <g transform="translate(556 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.715s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.700s"/>
 </g>
 <g transform="translate(556 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.776s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.715s"/>
 </g>
 <g transform="translate(556 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.837s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.730s"/>
 </g>
 <g transform="translate(556 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.898s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.745s"/>
 </g>
 <g transform="translate(556 154)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.760s"/>
 </g>
 <g transform="translate(556 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.020s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.775s"/>
 </g>
 <g transform="translate(556 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.081s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.790s"/>
 </g>
 <text x="570" y="72" fill="#c3a7a9" font-size="13">Sep</text>
 <g transform="translate(570 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.764s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.720s"/>
 </g>
 <g transform="translate(570 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.825s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.735s"/>
 </g>
 <g transform="translate(570 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.886s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.750s"/>
 </g>
 <g transform="translate(570 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.947s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.765s"/>
 </g>
 <g transform="translate(570 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.008s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.780s"/>
 </g>
 <g transform="translate(570 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.069s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.795s"/>
 </g>
 <g transform="translate(570 186)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.810s"/>
 </g>
 <g transform="translate(584 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.813s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.740s"/>
 </g>
 <g transform="translate(584 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.874s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.755s"/>
 </g>
 <g transform="translate(584 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.935s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.770s"/>
 </g>
 <g transform="translate(584 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.996s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.785s"/>
 </g>
 <g transform="translate(584 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.057s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.800s"/>
 </g>
 <g transform="translate(584 170)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.815s"/>
 </g>
 <g transform="translate(584 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.179s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.830s"/>
 </g>
 <g transform="translate(598 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.862s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.760s"/>
 </g>
 <g transform="translate(598 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.923s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.775s"/>
 </g>
 <g transform="translate(598 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.984s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.790s"/>
 </g>
 <g transform="translate(598 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.045s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.805s"/>
 </g>
 <g transform="translate(598 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.106s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.820s"/>
 </g>
 <g transform="translate(598 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.167s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.835s"/>
 </g>
 <g transform="translate(598 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.228s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.850s"/>
 </g>
 <g transform="translate(612 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.911s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.780s"/>
 </g>
 <g transform="translate(612 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.972s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.795s"/>
 </g>
 <g transform="translate(612 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.033s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.810s"/>
 </g>
 <g transform="translate(612 138)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.825s"/>
 </g>
 <g transform="translate(612 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.155s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.840s"/>
 </g>
 <g transform="translate(612 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.216s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.855s"/>
 </g>
 <g transform="translate(612 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.277s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.870s"/>
 </g>
 <text x="626" y="72" fill="#c3a7a9" font-size="13">Oct</text>
 <g transform="translate(626 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-1.960s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.800s"/>
 </g>
 <g transform="translate(626 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.021s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.815s"/>
 </g>
 <g transform="translate(626 122)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.830s"/>
 </g>
 <g transform="translate(626 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.143s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.845s"/>
 </g>
 <g transform="translate(626 154)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.860s"/>
 </g>
 <g transform="translate(626 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.265s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.875s"/>
 </g>
 <g transform="translate(626 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.326s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.890s"/>
 </g>
 <g transform="translate(640 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.009s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.820s"/>
 </g>
 <g transform="translate(640 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.070s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.835s"/>
 </g>
 <g transform="translate(640 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.131s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.850s"/>
 </g>
 <g transform="translate(640 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.192s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.865s"/>
 </g>
 <g transform="translate(640 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.253s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.880s"/>
 </g>
 <g transform="translate(640 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.314s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.895s"/>
 </g>
 <g transform="translate(640 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.375s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.910s"/>
 </g>
 <g transform="translate(654 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.058s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.840s"/>
 </g>
 <g transform="translate(654 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.119s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.855s"/>
 </g>
 <g transform="translate(654 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.180s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.870s"/>
 </g>
 <g transform="translate(654 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.241s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.885s"/>
 </g>
 <g transform="translate(654 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.302s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.900s"/>
 </g>
 <g transform="translate(654 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.363s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.915s"/>
 </g>
 <g transform="translate(654 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.424s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.930s"/>
 </g>
 <g transform="translate(668 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.107s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.860s"/>
 </g>
 <g transform="translate(668 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.168s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.875s"/>
 </g>
 <g transform="translate(668 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.229s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.890s"/>
 </g>
 <g transform="translate(668 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ea3349"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ea3349"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.290s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.905s"/>
 </g>
 <g transform="translate(668 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.351s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.920s"/>
 </g>
 <g transform="translate(668 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.412s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.935s"/>
 </g>
 <g transform="translate(668 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.473s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.950s"/>
 </g>
 <text x="682" y="72" fill="#c3a7a9" font-size="13">Nov</text>
 <g transform="translate(682 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.156s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.880s"/>
 </g>
 <g transform="translate(682 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.217s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.895s"/>
 </g>
 <g transform="translate(682 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.278s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.910s"/>
 </g>
 <g transform="translate(682 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.339s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.925s"/>
 </g>
 <g transform="translate(682 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.400s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.940s"/>
 </g>
 <g transform="translate(682 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.461s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.955s"/>
 </g>
 <g transform="translate(682 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.522s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.970s"/>
 </g>
 <g transform="translate(696 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.205s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.900s"/>
 </g>
 <g transform="translate(696 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.266s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.915s"/>
 </g>
 <g transform="translate(696 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.327s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.930s"/>
 </g>
 <g transform="translate(696 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.388s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.945s"/>
 </g>
 <g transform="translate(696 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.449s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.960s"/>
 </g>
 <g transform="translate(696 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.510s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.975s"/>
 </g>
 <g transform="translate(696 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.571s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.990s"/>
 </g>
 <g transform="translate(710 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.254s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.920s"/>
 </g>
 <g transform="translate(710 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.315s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.935s"/>
 </g>
 <g transform="translate(710 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.376s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.950s"/>
 </g>
 <g transform="translate(710 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.437s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.965s"/>
 </g>
 <g transform="translate(710 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.498s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.980s"/>
 </g>
 <g transform="translate(710 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.559s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.995s"/>
 </g>
 <g transform="translate(710 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.620s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.010s"/>
 </g>
 <g transform="translate(724 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.303s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.940s"/>
 </g>
 <g transform="translate(724 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.364s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.955s"/>
 </g>
 <g transform="translate(724 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.425s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.970s"/>
 </g>
 <g transform="translate(724 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.486s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.985s"/>
 </g>
 <g transform="translate(724 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.547s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.000s"/>
 </g>
 <g transform="translate(724 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.608s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.015s"/>
 </g>
 <g transform="translate(724 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.669s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.030s"/>
 </g>
 <g transform="translate(738 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.352s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.960s"/>
 </g>
 <g transform="translate(738 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.413s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.975s"/>
 </g>
 <g transform="translate(738 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.474s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.990s"/>
 </g>
 <g transform="translate(738 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ff7079"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ff7079"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.535s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ff7079" style="animation-delay:1.005s"/>
 </g>
 <g transform="translate(738 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#ff7079"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#ff7079"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.596s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#ff7079" style="animation-delay:1.020s"/>
 </g>
 <g transform="translate(738 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.657s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.035s"/>
 </g>
 <g transform="translate(738 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.718s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.050s"/>
 </g>
 <text x="752" y="72" fill="#c3a7a9" font-size="13">Dec</text>
 <g transform="translate(752 90)">
-<rect width="12" height="12" rx="2" fill="#321219"/>
+<rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.980s"/>
 </g>
 <g transform="translate(752 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.462s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.995s"/>
 </g>
 <g transform="translate(752 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.523s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:1.010s"/>
 </g>
 <g transform="translate(752 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.584s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.025s"/>
 </g>
 <g transform="translate(752 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.645s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.040s"/>
 </g>
 <g transform="translate(752 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.706s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.055s"/>
 </g>
 <g transform="translate(752 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.767s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.070s"/>
 </g>
 <g transform="translate(766 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.450s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.000s"/>
 </g>
 <g transform="translate(766 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.511s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.015s"/>
 </g>
 <g transform="translate(766 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.572s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.030s"/>
 </g>
 <g transform="translate(766 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.633s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.045s"/>
 </g>
 <g transform="translate(766 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.694s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.060s"/>
 </g>
 <g transform="translate(766 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.755s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.075s"/>
 </g>
 <g transform="translate(766 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.816s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.090s"/>
 </g>
 <g transform="translate(780 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.499s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.020s"/>
 </g>
 <g transform="translate(780 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.560s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.035s"/>
 </g>
 <g transform="translate(780 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.621s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:1.050s"/>
 </g>
 <g transform="translate(780 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.682s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.065s"/>
 </g>
 <g transform="translate(780 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.743s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.080s"/>
 </g>
 <g transform="translate(780 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.804s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.095s"/>
 </g>
 <g transform="translate(780 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.865s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:1.110s"/>
 </g>
 <g transform="translate(794 90)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.548s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.040s"/>
 </g>
 <g transform="translate(794 106)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.609s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.055s"/>
 </g>
 <g transform="translate(794 122)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.670s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.070s"/>
 </g>
 <g transform="translate(794 138)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.731s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.085s"/>
 </g>
 <g transform="translate(794 154)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.792s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.100s"/>
 </g>
 <g transform="translate(794 170)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#711927"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#711927"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.853s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.115s"/>
 </g>
 <g transform="translate(794 186)">
-<g class="still"><rect width="12" height="12" rx="2" fill="#b42337"/></g><rect width="12" height="12" rx="2" fill="#321219"/>
-<g class="lift"><rect width="12" height="12" rx="2" fill="#b42337"/>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 0" keyTimes="0;.11;.24;1" begin="-2.914s" dur="4.6s" repeatCount="indefinite"/>
-</g>
+<rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:1.130s"/>
 </g>
 <text x="34" y="116" fill="#c3a7a9" font-size="12">Mon</text>
 <text x="34" y="148" fill="#c3a7a9" font-size="12">Wed</text>
 <text x="34" y="180" fill="#c3a7a9" font-size="12">Fri</text>
-<text x="66" y="223" font-size="13" fill="#c3a7a9">Outlined blocks mark the longest streak</text></g></svg>
+<text x="66" y="223" font-size="13" fill="#c3a7a9">The moving highlight marks the longest streak</text></g></svg>

@@ -1,23 +1,28 @@
 <p><img src="assets/banner.svg" width="100%" alt="Aaradhy, @Proxy939. Solo Leveling irl."></p>
 
-<p><img src="assets/about.svg" width="100%" alt="About Aaradhy. Computer engineering student building AI and full-stack software, including Pipeline Builder, AstraShield, and Kizuna."></p>
+<p><img src="assets/about.svg" width="100%" alt="About Aaradhy. Computer engineering student building AI and full-stack software, including Recursia-Dx-ML, GigaPath AI, and Kizuna."></p>
 
 <p><img src="assets/stack.svg" width="100%" alt="Stack: Python, JavaScript, TypeScript, Kotlin, HTML, CSS, Solidity, Shell, GLSL, C++, Jupyter, C, Go Template, and Rust."></p>
 
 <p><img src="assets/stats.svg" width="100%" alt="Public original repository stats and primary language distribution."></p>
 
-<p><img src="assets/contributions.svg" width="100%" alt="Contribution calendar with rising red blocks and current and longest streaks."></p>
+<p><img src="assets/contributions.svg" width="100%" alt="Contribution calendar with a sweeping red block reveal, an animated longest-streak highlight, and current and longest streak totals."></p>
 
 <p><img src="assets/projects.svg" width="100%" alt="Projects"></p>
 
 <p>
-<a href="https://github.com/Proxy939/Recursia-Dx-ML"><img src="assets/recursia.svg" width="49%" alt="Recursia-Dx-ML, explainable AI for digital pathology"></a>
-<a href="https://github.com/Proxy939/GigaPath-AI-WSI-Breast-Cancer-Lesion-Analysis"><img src="assets/gigapath.svg" width="49%" alt="GigaPath AI, breast cancer lesion analysis"></a>
+<a href="https://github.com/Arya036/AML_investigation_detection"><img src="assets/aml.svg" width="49%" alt="AML Investigation Detection — Transaction patterns for AML review"></a>
+<a href="https://github.com/Proxy939/Recursia-Dx-ML"><img src="assets/recursia.svg" width="49%" alt="Recursia-Dx-ML — Explainable AI for digital pathology"></a>
 </p>
 
 <p>
-<a href="https://github.com/Proxy939/pipeline-builder"><img src="assets/pipeline.svg" width="49%" alt="Pipeline Builder, visual data pipelines"></a>
-<a href="https://github.com/Proxy939/AstraShield"><img src="assets/astra.svg" width="49%" alt="AstraShield, orbital collision risk scoring"></a>
+<a href="https://github.com/AyushX1602/Real-Chain"><img src="assets/real-chain.svg" width="49%" alt="Real-Chain — Fractional real-estate settlement"></a>
+<a href="https://github.com/Proxy939/GigaPath-AI-WSI-Breast-Cancer-Lesion-Analysis"><img src="assets/gigapath.svg" width="49%" alt="GigaPath AI — Whole-slide breast tissue analysis"></a>
+</p>
+
+<p>
+<a href="https://github.com/Proxy939/Reimbursement-management"><img src="assets/reimbursement.svg" width="49%" alt="Reimbursement Management — Expense approvals and role-based access"></a>
+<a href="https://github.com/Proxy939/Kizuna--Anime-4K-Upscaler"><img src="assets/kizuna.svg" width="49%" alt="Kizuna Anime 4K Upscaler — Real-time anime video upscaling"></a>
 </p>
 
 <p align="center">

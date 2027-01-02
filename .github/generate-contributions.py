@@ -54,7 +54,25 @@ start = first - timedelta(days=(first.weekday() + 1) % 7)
 
 svg = ['''<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="249" viewBox="0 0 1040 249" role="img" aria-labelledby="title">
 <title id="title">GitHub contribution streak</title>
-<style>.still { display:none } @media(prefers-reduced-motion:reduce) { .lift { display:none } .still { display:inline } }</style>
+<style>
+.tile { transform-box:fill-box; transform-origin:center; animation:reveal 6s both infinite; }
+.highlight { animation:streak 6s both infinite; }
+@keyframes reveal {
+    0%, 100% { opacity:.04; transform:translateY(4px) scale(.32) }
+    8% { opacity:1; transform:translateY(-2px) scale(1) }
+    14%, 70% { opacity:1; transform:translateY(0) scale(1) }
+    79% { opacity:.04; transform:translateY(3px) scale(.35) }
+}
+@keyframes streak {
+    0%, 100% { opacity:0 }
+    7%, 51% { opacity:.95 }
+    65% { opacity:0 }
+}
+@media(prefers-reduced-motion:reduce) {
+    .tile, .highlight { animation:none }
+    .highlight { opacity:.85 }
+}
+</style>
 <rect x=".5" y=".5" width="1039" height="248" rx="17" fill="#12090c" stroke="#482026"/>
 <rect x="34" y="24" width="12" height="12" rx="2" fill="#ff484f"/>
 <g font-family="ui-monospace,Consolas,monospace" fill="#f3e6e5">
@@ -74,22 +92,20 @@ for day, (level, _) in days.items():
     if month != day.month and (row == 0 or month is None):
         svg.append(f'<text x="{x}" y="72" fill="#c3a7a9" font-size="13">{day:%b}</text>')
         month = day.month
-    color = colors[level]
-    outline = ' stroke="#ffb7b8" stroke-width=".8"' if day in longest else ''
-    block = f'<rect width="12" height="12" rx="2" fill="{color}"{outline}/>'
+    delay = week * .020 + row * .015
     svg.append(f'<g transform="translate({x} {y})">')
-    if level:
-        delay = week * 0.049 + row * 0.061
-        lift = 3 + level
-        svg.append(f'<g class="still">{block}</g><rect width="12" height="12" rx="2" fill="#321219"/>')
-        svg.append(f'''<g class="lift">{block}
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -{lift};0 0;0 0" keyTimes="0;.11;.24;1" begin="-{delay:.3f}s" dur="4.6s" repeatCount="indefinite"/>
-</g>''')
-    else:
-        svg.append(block)
+    svg.append(
+        f'<rect class="tile" width="12" height="12" rx="2" fill="{colors[level]}" '
+        f'style="animation-delay:{delay:.3f}s"/>'
+    )
+    if day in longest:
+        svg.append(
+            f'<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" '
+            f'stroke="#ffd1d2" stroke-width=".85" style="animation-delay:{delay:.3f}s"/>'
+        )
     svg.append("</g>")
 
 for row, label in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
     svg.append(f'<text x="34" y="{100 + row * 16}" fill="#c3a7a9" font-size="12">{label}</text>')
-svg.append('<text x="66" y="223" font-size="13" fill="#c3a7a9">Outlined blocks mark the longest streak</text></g></svg>')
+svg.append('<text x="66" y="223" font-size="13" fill="#c3a7a9">The moving highlight marks the longest streak</text></g></svg>')
 Path("assets/contributions.svg").write_text("\n".join(svg) + "\n", encoding="utf-8")
