@@ -1,12 +1,12 @@
-<p><img src="assets/banner.svg" width="100%" alt="Aaradhy, @Proxy939. Solo Leveling irl."></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-static.svg"><img src="assets/banner.svg" width="100%" alt="Aaradhy's GitHub profile banner."></picture></p>
 
-<p><img src="assets/about.svg" width="100%" alt="About Aaradhy. Computer engineering student building AI and full-stack software, including Recursia-Dx-ML, GigaPath AI, and Kizuna."></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/about-static.svg"><img src="assets/about.svg" width="100%" alt="About Aaradhy and recent public repository activity."></picture></p>
 
 <p><img src="assets/stack.svg" width="100%" alt="Stack: Python, JavaScript, TypeScript, Kotlin, HTML, CSS, Solidity, Shell, GLSL, C++, Jupyter, C, Go Template, and Rust."></p>
 
-<p><img src="assets/stats.svg" width="100%" alt="Public original repository stats and primary language distribution."></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stats-static.svg"><img src="assets/stats.svg" width="100%" alt="Public original repository stats and primary language distribution."></picture></p>
 
-<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/contributions-static.svg"><img src="assets/contributions.svg" width="100%" alt="Contribution calendar with a sweeping red block reveal, an animated longest-streak highlight, and current and longest streak totals."></picture></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/contributions-static.svg"><img src="assets/contributions.svg" width="100%" alt="Contribution calendar with a sweeping block reveal and cycling colors, an animated longest-streak highlight, and current and longest streak totals."></picture></p>
 
 <p><img src="assets/projects.svg" width="100%" alt="Projects"></p>
 

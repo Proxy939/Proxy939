@@ -1,4 +1,4 @@
-name: Refresh contribution calendar
+name: Refresh profile dashboard
 on:
   schedule:
     - cron: '37 3 * * *'
@@ -8,17 +8,26 @@ permissions:
   contents: write
 
 concurrency:
-  group: contribution-calendar
+  group: profile-dashboard
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 .github/generate-contributions.py
-      - name: Commit updated calendar
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==12.0.0
+      - name: Generate profile panels
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git add assets/contributions.svg assets/contributions-static.svg
+          python .github/generate-profile.py
+          python .github/generate-contributions.py
+      - name: Commit updated panels
+        run: |
+          git add assets/{banner,about,stats,contributions}{,-static}.svg
           if git diff --cached --quiet; then exit 0; fi
-          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh contribution calendar"
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh profile dashboard"
           git push

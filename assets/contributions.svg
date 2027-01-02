@@ -1,4 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="249" viewBox="0 0 1040 249" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="249" viewBox="0 0 1040 249" role="img" aria-labelledby="title"><style>
+@keyframes palette-cycle {
+    from { filter:hue-rotate(0deg) }
+    to { filter:hue-rotate(360deg) }
+}
+.palette { animation:palette-cycle 24s linear infinite }
+@media(prefers-reduced-motion:reduce) { .palette { animation:none } }
+</style><g class="palette">
 <title id="title">GitHub contribution streak</title>
 <style>
 .tile { transform-box:fill-box; transform-origin:center; animation:reveal 6s both infinite; }
@@ -29,7 +36,6 @@
 <text x="854" y="111" font-weight="bold" font-size="25">27 days</text><text x="854" y="134" font-size="14" fill="#c3a7a9">current streak</text>
 <text x="854" y="169" font-weight="bold" font-size="25">65 days</text><text x="854" y="192" font-size="14" fill="#c3a7a9">longest streak</text>
 <text x="854" y="214" font-size="13" fill="#c3a7a9">Dec 30 – Mar 04</text>
-<text x="66" y="72" fill="#c3a7a9" font-size="13">Dec</text>
 <g transform="translate(66 90)">
 <rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.000s"/>
 </g>
@@ -44,6 +50,7 @@
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.045s"/>
 <rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.045s"/>
 </g>
+<text x="66" y="72" fill="#c3a7a9" font-size="13">Jan</text>
 <g transform="translate(66 154)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.060s"/>
 <rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.060s"/>
@@ -56,7 +63,6 @@
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.090s"/>
 <rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.090s"/>
 </g>
-<text x="80" y="72" fill="#c3a7a9" font-size="13">Jan</text>
 <g transform="translate(80 90)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.020s"/>
 <rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" stroke="#ffd1d2" stroke-width=".85" style="animation-delay:0.020s"/>
@@ -380,6 +386,7 @@
 <g transform="translate(248 122)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.290s"/>
 </g>
+<text x="248" y="72" fill="#c3a7a9" font-size="13">Apr</text>
 <g transform="translate(248 138)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.305s"/>
 </g>
@@ -392,7 +399,6 @@
 <g transform="translate(248 186)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.350s"/>
 </g>
-<text x="262" y="72" fill="#c3a7a9" font-size="13">Apr</text>
 <g transform="translate(262 90)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.280s"/>
 </g>
@@ -471,13 +477,13 @@
 <g transform="translate(304 154)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.400s"/>
 </g>
+<text x="304" y="72" fill="#c3a7a9" font-size="13">May</text>
 <g transform="translate(304 170)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.415s"/>
 </g>
 <g transform="translate(304 186)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.430s"/>
 </g>
-<text x="318" y="72" fill="#c3a7a9" font-size="13">May</text>
 <g transform="translate(318 90)">
 <rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.360s"/>
 </g>
@@ -565,6 +571,7 @@
 <g transform="translate(374 90)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.440s"/>
 </g>
+<text x="374" y="72" fill="#c3a7a9" font-size="13">Jun</text>
 <g transform="translate(374 106)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.455s"/>
 </g>
@@ -583,7 +590,6 @@
 <g transform="translate(374 186)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.530s"/>
 </g>
-<text x="388" y="72" fill="#c3a7a9" font-size="13">Jun</text>
 <g transform="translate(388 90)">
 <rect class="tile" width="12" height="12" rx="2" fill="#b42337" style="animation-delay:0.460s"/>
 </g>
@@ -656,6 +662,7 @@
 <g transform="translate(430 122)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.550s"/>
 </g>
+<text x="430" y="72" fill="#c3a7a9" font-size="13">Jul</text>
 <g transform="translate(430 138)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.565s"/>
 </g>
@@ -668,7 +675,6 @@
 <g transform="translate(430 186)">
 <rect class="tile" width="12" height="12" rx="2" fill="#ea3349" style="animation-delay:0.610s"/>
 </g>
-<text x="444" y="72" fill="#c3a7a9" font-size="13">Jul</text>
 <g transform="translate(444 90)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.540s"/>
 </g>
@@ -750,10 +756,10 @@
 <g transform="translate(486 170)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.675s"/>
 </g>
+<text x="486" y="72" fill="#c3a7a9" font-size="13">Aug</text>
 <g transform="translate(486 186)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.690s"/>
 </g>
-<text x="500" y="72" fill="#c3a7a9" font-size="13">Aug</text>
 <g transform="translate(500 90)">
 <rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.620s"/>
 </g>
@@ -844,6 +850,7 @@
 <g transform="translate(556 106)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.715s"/>
 </g>
+<text x="556" y="72" fill="#c3a7a9" font-size="13">Sep</text>
 <g transform="translate(556 122)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.730s"/>
 </g>
@@ -859,7 +866,6 @@
 <g transform="translate(556 186)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.790s"/>
 </g>
-<text x="570" y="72" fill="#c3a7a9" font-size="13">Sep</text>
 <g transform="translate(570 90)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.720s"/>
 </g>
@@ -935,6 +941,7 @@
 <g transform="translate(612 138)">
 <rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.825s"/>
 </g>
+<text x="612" y="72" fill="#c3a7a9" font-size="13">Oct</text>
 <g transform="translate(612 154)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.840s"/>
 </g>
@@ -944,7 +951,6 @@
 <g transform="translate(612 186)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.870s"/>
 </g>
-<text x="626" y="72" fill="#c3a7a9" font-size="13">Oct</text>
 <g transform="translate(626 90)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.800s"/>
 </g>
@@ -1120,6 +1126,7 @@
 <g transform="translate(738 106)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.975s"/>
 </g>
+<text x="738" y="72" fill="#c3a7a9" font-size="13">Dec</text>
 <g transform="translate(738 122)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:0.990s"/>
 </g>
@@ -1135,7 +1142,6 @@
 <g transform="translate(738 186)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.050s"/>
 </g>
-<text x="752" y="72" fill="#c3a7a9" font-size="13">Dec</text>
 <g transform="translate(752 90)">
 <rect class="tile" width="12" height="12" rx="2" fill="#321219" style="animation-delay:0.980s"/>
 </g>
@@ -1214,6 +1220,7 @@
 <g transform="translate(794 154)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.100s"/>
 </g>
+<text x="794" y="72" fill="#c3a7a9" font-size="13">Jan</text>
 <g transform="translate(794 170)">
 <rect class="tile" width="12" height="12" rx="2" fill="#711927" style="animation-delay:1.115s"/>
 </g>
@@ -1223,4 +1230,4 @@
 <text x="34" y="116" fill="#c3a7a9" font-size="12">Mon</text>
 <text x="34" y="148" fill="#c3a7a9" font-size="12">Wed</text>
 <text x="34" y="180" fill="#c3a7a9" font-size="12">Fri</text>
-<text x="66" y="223" font-size="13" fill="#c3a7a9">The moving highlight marks the longest streak</text></g></svg>
+<text x="66" y="223" font-size="13" fill="#c3a7a9">The moving highlight marks the longest streak</text></g></g></svg>

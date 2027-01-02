@@ -1,9 +1,10 @@
 from datetime import date, timedelta
 from html.parser import HTMLParser
 from itertools import groupby
-from pathlib import Path
 import re
 from urllib.request import urlopen
+
+from profile_theme import write_panel
 
 
 class Calendar(HTMLParser):
@@ -85,13 +86,15 @@ if longest:
     svg.append(f'<text x="854" y="214" font-size="13" fill="#c3a7a9">{longest[0]:%b %d} – {longest[-1]:%b %d}</text>')
 
 month = None
+label_week = -4
 longest = set(longest)
 for day, (level, _) in days.items():
     week, row = divmod((day - start).days, 7)
     x, y = 66 + week * 14, 90 + row * 16
-    if month != day.month and (row == 0 or month is None):
+    if day.day <= 7 and month != day.month and week - label_week >= 4:
         svg.append(f'<text x="{x}" y="72" fill="#c3a7a9" font-size="13">{day:%b}</text>')
         month = day.month
+        label_week = week
     delay = week * .020 + row * .015
     svg.append(f'<g transform="translate({x} {y})">')
     svg.append(
@@ -108,7 +111,4 @@ for day, (level, _) in days.items():
 for row, label in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
     svg.append(f'<text x="34" y="{100 + row * 16}" fill="#c3a7a9" font-size="12">{label}</text>')
 svg.append('<text x="66" y="223" font-size="13" fill="#c3a7a9">The moving highlight marks the longest streak</text></g></svg>')
-animated = "\n".join(svg) + "\n"
-Path("assets/contributions.svg").write_text(animated, encoding="utf-8")
-static = re.sub(r"<style>.*?</style>", "", animated, count=1, flags=re.S)
-Path("assets/contributions-static.svg").write_text(static, encoding="utf-8")
+write_panel("contributions", "\n".join(svg) + "\n")
