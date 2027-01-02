@@ -108,15 +108,7 @@ for index, (ref, title, tag) in enumerate(rows):
     about += [rect(34,y-12,14,14,red,3),label(64,y,ref,16,red),label(133,y,title,19,bold=True),label(915,y,tag,15,muted)]
 svg('about',1040,288,about)
 
-stats = [heading('stats','public repositories · log scale'),heading('languages','',650)]
-values = [('repos',len(repos)),('stars',sum(r['stargazers_count'] for r in repos)),('forks',sum(r['forks_count'] for r in repos)),('issues',sum(r['open_issues_count'] for r in repos))]
-maximum = max(1, *(value for _, value in values))
-for i,(name,value) in enumerate(values):
-    x=35+i*147
-    segments=math.ceil(13*math.log1p(value)/math.log1p(maximum))
-    stats += [label(x,230-segments*11,f'{value:,}',23,bold=True),label(x,268,name,17,muted)]
-    for row in range(segments):
-        stats.append(rect(x,238-11*row,90,9,'#ff5660' if row==segments-1 else '#cb2134'))
+languages = [heading('languages')]
 counts = Counter(repo['language'] for repo in repos if repo['language'])
 buckets = counts.most_common(4)
 remaining = counts.total()-sum(count for _,count in buckets)
@@ -129,11 +121,11 @@ for i,(name,count) in enumerate(buckets):
     cumulative+=count
     end=round(100*cumulative/counts.total())
     while cell<end:
-        stats.append(rect(650+16*(cell%10),64+16*(cell//10),14,14,colors[i]))
+        languages.append(rect(34+29*(cell%20),64+25*(cell//20),25,21,colors[i]))
         cell+=1
-    stats += [rect(830,70+30*i,11,11,colors[i]),label(848,80+30*i,name,16,bold=True),label(974,80+30*i,f'{100*count/counts.total():.0f}%',15,muted)]
-stats.append(label(650,268,'Primary language per original repo',15,muted))
-svg('stats',1040,291,stats)
+    languages += [rect(650,65+25*i,11,11,colors[i]),label(670,76+25*i,name,16,bold=True),label(947,76+25*i,f'{100*count/counts.total():.0f}%',15,muted)]
+languages.append(label(34,215,'Primary language per original repo',15,muted))
+svg('languages',1040,239,languages)
 
 
 query = f"author:{login} is:pr is:public -user:{login}"

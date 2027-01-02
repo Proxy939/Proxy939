@@ -40,7 +40,7 @@ jobs:
         run: |
           git add assets/activity-calendar{,-static}.svg
           if [[ "$REFRESH_PROFILE" == true ]]; then
-            git add README.md assets/{banner,about,stats,oss-repositories}{,-static}.svg
+            git add README.md assets/{banner,about,languages,oss-repositories}{,-static}.svg
           fi
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh profile dashboard"

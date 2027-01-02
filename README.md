@@ -4,7 +4,7 @@
 
 <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/theme/stack-static.svg"><img src="assets/theme/stack.svg" width="100%" alt="Stack: Python, JavaScript, TypeScript, Kotlin, HTML, CSS, Solidity, Shell, GLSL, C++, Jupyter, C, Go Template, and Rust."></picture></p>
 
-<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stats-static.svg"><img src="assets/stats.svg" width="100%" alt="Public original repository stats and primary language distribution."></picture></p>
+<p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/languages-static.svg"><img src="assets/languages.svg" width="100%" alt="Primary language distribution across original public repositories."></picture></p>
 
 <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-calendar-static.svg"><img src="assets/activity-calendar.svg" width="100%" alt="Contribution calendar with a sweeping block reveal and cycling colors, and current and longest streak totals."></picture></p>
 
