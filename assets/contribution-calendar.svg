@@ -1,0 +1,862 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="249" viewBox="0 0 1040 249" role="img" aria-labelledby="title"><style>
+@keyframes palette-cycle {
+    from { filter:hue-rotate(0deg) }
+    to { filter:hue-rotate(360deg) }
+}
+.palette { animation:palette-cycle 24s linear infinite }
+@media(prefers-reduced-motion:reduce) { .palette { animation:none } }
+</style><g class="palette">
+<title id="title">GitHub contribution streak</title>
+<style>
+.tile { transform-box:fill-box; transform-origin:center; animation:reveal 6s both infinite; }
+.highlight { animation:streak 6s both infinite; }
+@keyframes reveal {
+    0%, 100% { opacity:.04; transform:translateY(4px) scale(.32) }
+    8% { opacity:1; transform:translateY(-2px) scale(1) }
+    14%, 70% { opacity:1; transform:translateY(0) scale(1) }
+    79% { opacity:.04; transform:translateY(3px) scale(.35) }
+}
+@keyframes streak {
+    0%, 100% { opacity:0 }
+    7%, 51% { opacity:.95 }
+    65% { opacity:0 }
+}
+@media(prefers-reduced-motion:reduce) {
+    .tile, .highlight { animation:none }
+    .highlight { opacity:.85 }
+}
+</style>
+<rect x=".5" y=".5" width="1039" height="248" rx="17" fill="#12090c" stroke="#482026"/>
+<rect x="34" y="24" width="12" height="12" rx="2" fill="#ff484f"/>
+<g font-family="ui-monospace,Consolas,monospace" fill="#f3e6e5">
+<text x="58" y="37" font-size="23" font-weight="bold">streak</text>
+<path d="M830 27v192" stroke="#482026"/>
+
+<text x="854" y="53" font-weight="bold" font-size="25">3,220</text><text x="854" y="76" font-size="14" fill="#c3a7a9">contributions shown</text>
+<text x="854" y="111" font-weight="bold" font-size="25">27 days</text><text x="854" y="134" font-size="14" fill="#c3a7a9">current streak</text>
+<text x="854" y="169" font-weight="bold" font-size="25">65 days</text><text x="854" y="192" font-size="14" fill="#c3a7a9">longest streak</text>
+<text x="854" y="214" font-size="13" fill="#c3a7a9">Dec 30 – Mar 04</text>
+<g transform="translate(66 90)" data-date="2025-12-28" data-level="0" data-count="0"><title>2025-12-28: 0 contributions</title><g class="tile" style="animation-delay:0.000s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<g transform="translate(66 106)" data-date="2025-12-29" data-level="0" data-count="0"><title>2025-12-29: 0 contributions</title><g class="tile" style="animation-delay:0.015s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<g transform="translate(66 122)" data-date="2025-12-30" data-level="1" data-count="14"><title>2025-12-30: 14 contributions</title><g class="tile" style="animation-delay:0.030s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.030s"/>
+</g></g>
+<g transform="translate(66 138)" data-date="2025-12-31" data-level="1" data-count="10"><title>2025-12-31: 10 contributions</title><g class="tile" style="animation-delay:0.045s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.045s"/>
+</g></g>
+<text x="66" y="72" fill="#c3a7a9" font-size="13">Jan</text>
+<g transform="translate(66 154)" data-date="2026-01-01" data-level="1" data-count="5"><title>2026-01-01: 5 contributions</title><g class="tile" style="animation-delay:0.060s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.060s"/>
+</g></g>
+<g transform="translate(66 170)" data-date="2026-01-02" data-level="2" data-count="23"><title>2026-01-02: 23 contributions</title><g class="tile" style="animation-delay:0.075s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.075s"/>
+</g></g>
+<g transform="translate(66 186)" data-date="2026-01-03" data-level="1" data-count="6"><title>2026-01-03: 6 contributions</title><g class="tile" style="animation-delay:0.090s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.090s"/>
+</g></g>
+<g transform="translate(80 90)" data-date="2026-01-04" data-level="1" data-count="7"><title>2026-01-04: 7 contributions</title><g class="tile" style="animation-delay:0.020s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.020s"/>
+</g></g>
+<g transform="translate(80 106)" data-date="2026-01-05" data-level="1" data-count="8"><title>2026-01-05: 8 contributions</title><g class="tile" style="animation-delay:0.035s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.035s"/>
+</g></g>
+<g transform="translate(80 122)" data-date="2026-01-06" data-level="1" data-count="2"><title>2026-01-06: 2 contributions</title><g class="tile" style="animation-delay:0.050s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.050s"/>
+</g></g>
+<g transform="translate(80 138)" data-date="2026-01-07" data-level="1" data-count="10"><title>2026-01-07: 10 contributions</title><g class="tile" style="animation-delay:0.065s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.065s"/>
+</g></g>
+<g transform="translate(80 154)" data-date="2026-01-08" data-level="1" data-count="16"><title>2026-01-08: 16 contributions</title><g class="tile" style="animation-delay:0.080s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.080s"/>
+</g></g>
+<g transform="translate(80 170)" data-date="2026-01-09" data-level="1" data-count="1"><title>2026-01-09: 1 contribution</title><g class="tile" style="animation-delay:0.095s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.095s"/>
+</g></g>
+<g transform="translate(80 186)" data-date="2026-01-10" data-level="1" data-count="6"><title>2026-01-10: 6 contributions</title><g class="tile" style="animation-delay:0.110s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.110s"/>
+</g></g>
+<g transform="translate(94 90)" data-date="2026-01-11" data-level="1" data-count="9"><title>2026-01-11: 9 contributions</title><g class="tile" style="animation-delay:0.040s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.040s"/>
+</g></g>
+<g transform="translate(94 106)" data-date="2026-01-12" data-level="2" data-count="18"><title>2026-01-12: 18 contributions</title><g class="tile" style="animation-delay:0.055s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.055s"/>
+</g></g>
+<g transform="translate(94 122)" data-date="2026-01-13" data-level="2" data-count="28"><title>2026-01-13: 28 contributions</title><g class="tile" style="animation-delay:0.070s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.070s"/>
+</g></g>
+<g transform="translate(94 138)" data-date="2026-01-14" data-level="1" data-count="4"><title>2026-01-14: 4 contributions</title><g class="tile" style="animation-delay:0.085s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.085s"/>
+</g></g>
+<g transform="translate(94 154)" data-date="2026-01-15" data-level="1" data-count="10"><title>2026-01-15: 10 contributions</title><g class="tile" style="animation-delay:0.100s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.100s"/>
+</g></g>
+<g transform="translate(94 170)" data-date="2026-01-16" data-level="1" data-count="9"><title>2026-01-16: 9 contributions</title><g class="tile" style="animation-delay:0.115s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.115s"/>
+</g></g>
+<g transform="translate(94 186)" data-date="2026-01-17" data-level="1" data-count="2"><title>2026-01-17: 2 contributions</title><g class="tile" style="animation-delay:0.130s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.130s"/>
+</g></g>
+<g transform="translate(108 90)" data-date="2026-01-18" data-level="3" data-count="45"><title>2026-01-18: 45 contributions</title><g class="tile" style="animation-delay:0.060s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.060s"/>
+</g></g>
+<g transform="translate(108 106)" data-date="2026-01-19" data-level="1" data-count="14"><title>2026-01-19: 14 contributions</title><g class="tile" style="animation-delay:0.075s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.075s"/>
+</g></g>
+<g transform="translate(108 122)" data-date="2026-01-20" data-level="3" data-count="34"><title>2026-01-20: 34 contributions</title><g class="tile" style="animation-delay:0.090s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.090s"/>
+</g></g>
+<g transform="translate(108 138)" data-date="2026-01-21" data-level="2" data-count="21"><title>2026-01-21: 21 contributions</title><g class="tile" style="animation-delay:0.105s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.105s"/>
+</g></g>
+<g transform="translate(108 154)" data-date="2026-01-22" data-level="2" data-count="18"><title>2026-01-22: 18 contributions</title><g class="tile" style="animation-delay:0.120s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.120s"/>
+</g></g>
+<g transform="translate(108 170)" data-date="2026-01-23" data-level="1" data-count="14"><title>2026-01-23: 14 contributions</title><g class="tile" style="animation-delay:0.135s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.135s"/>
+</g></g>
+<g transform="translate(108 186)" data-date="2026-01-24" data-level="1" data-count="8"><title>2026-01-24: 8 contributions</title><g class="tile" style="animation-delay:0.150s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.150s"/>
+</g></g>
+<g transform="translate(122 90)" data-date="2026-01-25" data-level="1" data-count="1"><title>2026-01-25: 1 contribution</title><g class="tile" style="animation-delay:0.080s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.080s"/>
+</g></g>
+<g transform="translate(122 106)" data-date="2026-01-26" data-level="1" data-count="2"><title>2026-01-26: 2 contributions</title><g class="tile" style="animation-delay:0.095s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.095s"/>
+</g></g>
+<g transform="translate(122 122)" data-date="2026-01-27" data-level="1" data-count="1"><title>2026-01-27: 1 contribution</title><g class="tile" style="animation-delay:0.110s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.110s"/>
+</g></g>
+<g transform="translate(122 138)" data-date="2026-01-28" data-level="1" data-count="12"><title>2026-01-28: 12 contributions</title><g class="tile" style="animation-delay:0.125s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.125s"/>
+</g></g>
+<g transform="translate(122 154)" data-date="2026-01-29" data-level="1" data-count="1"><title>2026-01-29: 1 contribution</title><g class="tile" style="animation-delay:0.140s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.140s"/>
+</g></g>
+<g transform="translate(122 170)" data-date="2026-01-30" data-level="1" data-count="1"><title>2026-01-30: 1 contribution</title><g class="tile" style="animation-delay:0.155s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.155s"/>
+</g></g>
+<g transform="translate(122 186)" data-date="2026-01-31" data-level="1" data-count="8"><title>2026-01-31: 8 contributions</title><g class="tile" style="animation-delay:0.170s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.170s"/>
+</g></g>
+<text x="136" y="72" fill="#c3a7a9" font-size="13">Feb</text>
+<g transform="translate(136 90)" data-date="2026-02-01" data-level="4" data-count="53"><title>2026-02-01: 53 contributions</title><g class="tile" style="animation-delay:0.100s"><rect width="12" height="12" rx="2" fill="#ff7079"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.100s"/>
+</g></g>
+<g transform="translate(136 106)" data-date="2026-02-02" data-level="1" data-count="8"><title>2026-02-02: 8 contributions</title><g class="tile" style="animation-delay:0.115s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.115s"/>
+</g></g>
+<g transform="translate(136 122)" data-date="2026-02-03" data-level="1" data-count="11"><title>2026-02-03: 11 contributions</title><g class="tile" style="animation-delay:0.130s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.130s"/>
+</g></g>
+<g transform="translate(136 138)" data-date="2026-02-04" data-level="1" data-count="16"><title>2026-02-04: 16 contributions</title><g class="tile" style="animation-delay:0.145s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.145s"/>
+</g></g>
+<g transform="translate(136 154)" data-date="2026-02-05" data-level="1" data-count="1"><title>2026-02-05: 1 contribution</title><g class="tile" style="animation-delay:0.160s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.160s"/>
+</g></g>
+<g transform="translate(136 170)" data-date="2026-02-06" data-level="1" data-count="1"><title>2026-02-06: 1 contribution</title><g class="tile" style="animation-delay:0.175s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.175s"/>
+</g></g>
+<g transform="translate(136 186)" data-date="2026-02-07" data-level="1" data-count="2"><title>2026-02-07: 2 contributions</title><g class="tile" style="animation-delay:0.190s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.190s"/>
+</g></g>
+<g transform="translate(150 90)" data-date="2026-02-08" data-level="1" data-count="1"><title>2026-02-08: 1 contribution</title><g class="tile" style="animation-delay:0.120s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.120s"/>
+</g></g>
+<g transform="translate(150 106)" data-date="2026-02-09" data-level="1" data-count="1"><title>2026-02-09: 1 contribution</title><g class="tile" style="animation-delay:0.135s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.135s"/>
+</g></g>
+<g transform="translate(150 122)" data-date="2026-02-10" data-level="1" data-count="1"><title>2026-02-10: 1 contribution</title><g class="tile" style="animation-delay:0.150s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.150s"/>
+</g></g>
+<g transform="translate(150 138)" data-date="2026-02-11" data-level="1" data-count="1"><title>2026-02-11: 1 contribution</title><g class="tile" style="animation-delay:0.165s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.165s"/>
+</g></g>
+<g transform="translate(150 154)" data-date="2026-02-12" data-level="2" data-count="26"><title>2026-02-12: 26 contributions</title><g class="tile" style="animation-delay:0.180s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.180s"/>
+</g></g>
+<g transform="translate(150 170)" data-date="2026-02-13" data-level="2" data-count="24"><title>2026-02-13: 24 contributions</title><g class="tile" style="animation-delay:0.195s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.195s"/>
+</g></g>
+<g transform="translate(150 186)" data-date="2026-02-14" data-level="3" data-count="36"><title>2026-02-14: 36 contributions</title><g class="tile" style="animation-delay:0.210s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.210s"/>
+</g></g>
+<g transform="translate(164 90)" data-date="2026-02-15" data-level="2" data-count="29"><title>2026-02-15: 29 contributions</title><g class="tile" style="animation-delay:0.140s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.140s"/>
+</g></g>
+<g transform="translate(164 106)" data-date="2026-02-16" data-level="2" data-count="29"><title>2026-02-16: 29 contributions</title><g class="tile" style="animation-delay:0.155s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.155s"/>
+</g></g>
+<g transform="translate(164 122)" data-date="2026-02-17" data-level="1" data-count="10"><title>2026-02-17: 10 contributions</title><g class="tile" style="animation-delay:0.170s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.170s"/>
+</g></g>
+<g transform="translate(164 138)" data-date="2026-02-18" data-level="1" data-count="11"><title>2026-02-18: 11 contributions</title><g class="tile" style="animation-delay:0.185s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.185s"/>
+</g></g>
+<g transform="translate(164 154)" data-date="2026-02-19" data-level="2" data-count="20"><title>2026-02-19: 20 contributions</title><g class="tile" style="animation-delay:0.200s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.200s"/>
+</g></g>
+<g transform="translate(164 170)" data-date="2026-02-20" data-level="1" data-count="5"><title>2026-02-20: 5 contributions</title><g class="tile" style="animation-delay:0.215s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.215s"/>
+</g></g>
+<g transform="translate(164 186)" data-date="2026-02-21" data-level="1" data-count="5"><title>2026-02-21: 5 contributions</title><g class="tile" style="animation-delay:0.230s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.230s"/>
+</g></g>
+<g transform="translate(178 90)" data-date="2026-02-22" data-level="2" data-count="17"><title>2026-02-22: 17 contributions</title><g class="tile" style="animation-delay:0.160s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.160s"/>
+</g></g>
+<g transform="translate(178 106)" data-date="2026-02-23" data-level="2" data-count="17"><title>2026-02-23: 17 contributions</title><g class="tile" style="animation-delay:0.175s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.175s"/>
+</g></g>
+<g transform="translate(178 122)" data-date="2026-02-24" data-level="1" data-count="3"><title>2026-02-24: 3 contributions</title><g class="tile" style="animation-delay:0.190s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.190s"/>
+</g></g>
+<g transform="translate(178 138)" data-date="2026-02-25" data-level="1" data-count="3"><title>2026-02-25: 3 contributions</title><g class="tile" style="animation-delay:0.205s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.205s"/>
+</g></g>
+<g transform="translate(178 154)" data-date="2026-02-26" data-level="1" data-count="2"><title>2026-02-26: 2 contributions</title><g class="tile" style="animation-delay:0.220s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.220s"/>
+</g></g>
+<g transform="translate(178 170)" data-date="2026-02-27" data-level="1" data-count="3"><title>2026-02-27: 3 contributions</title><g class="tile" style="animation-delay:0.235s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.235s"/>
+</g></g>
+<g transform="translate(178 186)" data-date="2026-02-28" data-level="1" data-count="4"><title>2026-02-28: 4 contributions</title><g class="tile" style="animation-delay:0.250s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.250s"/>
+</g></g>
+<text x="192" y="72" fill="#c3a7a9" font-size="13">Mar</text>
+<g transform="translate(192 90)" data-date="2026-03-01" data-level="1" data-count="2"><title>2026-03-01: 2 contributions</title><g class="tile" style="animation-delay:0.180s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.180s"/>
+</g></g>
+<g transform="translate(192 106)" data-date="2026-03-02" data-level="1" data-count="3"><title>2026-03-02: 3 contributions</title><g class="tile" style="animation-delay:0.195s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.195s"/>
+</g></g>
+<g transform="translate(192 122)" data-date="2026-03-03" data-level="1" data-count="3"><title>2026-03-03: 3 contributions</title><g class="tile" style="animation-delay:0.210s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.210s"/>
+</g></g>
+<g transform="translate(192 138)" data-date="2026-03-04" data-level="1" data-count="1"><title>2026-03-04: 1 contribution</title><g class="tile" style="animation-delay:0.225s"><rect width="12" height="12" rx="2" fill="#711927"/>
+<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" stroke="#ffd1d2" stroke-width=".75" style="animation-delay:0.225s"/>
+</g></g>
+<g transform="translate(192 154)" data-date="2026-03-05" data-level="0" data-count="0"><title>2026-03-05: 0 contributions</title><g class="tile" style="animation-delay:0.240s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<g transform="translate(192 170)" data-date="2026-03-06" data-level="1" data-count="1"><title>2026-03-06: 1 contribution</title><g class="tile" style="animation-delay:0.255s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(192 186)" data-date="2026-03-07" data-level="1" data-count="1"><title>2026-03-07: 1 contribution</title><g class="tile" style="animation-delay:0.270s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(206 90)" data-date="2026-03-08" data-level="1" data-count="1"><title>2026-03-08: 1 contribution</title><g class="tile" style="animation-delay:0.200s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(206 106)" data-date="2026-03-09" data-level="1" data-count="2"><title>2026-03-09: 2 contributions</title><g class="tile" style="animation-delay:0.215s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(206 122)" data-date="2026-03-10" data-level="1" data-count="1"><title>2026-03-10: 1 contribution</title><g class="tile" style="animation-delay:0.230s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(206 138)" data-date="2026-03-11" data-level="1" data-count="1"><title>2026-03-11: 1 contribution</title><g class="tile" style="animation-delay:0.245s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(206 154)" data-date="2026-03-12" data-level="1" data-count="1"><title>2026-03-12: 1 contribution</title><g class="tile" style="animation-delay:0.260s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(206 170)" data-date="2026-03-13" data-level="1" data-count="1"><title>2026-03-13: 1 contribution</title><g class="tile" style="animation-delay:0.275s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(206 186)" data-date="2026-03-14" data-level="1" data-count="6"><title>2026-03-14: 6 contributions</title><g class="tile" style="animation-delay:0.290s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(220 90)" data-date="2026-03-15" data-level="3" data-count="36"><title>2026-03-15: 36 contributions</title><g class="tile" style="animation-delay:0.220s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
+</g></g>
+<g transform="translate(220 106)" data-date="2026-03-16" data-level="2" data-count="19"><title>2026-03-16: 19 contributions</title><g class="tile" style="animation-delay:0.235s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(220 122)" data-date="2026-03-17" data-level="1" data-count="2"><title>2026-03-17: 2 contributions</title><g class="tile" style="animation-delay:0.250s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(220 138)" data-date="2026-03-18" data-level="1" data-count="2"><title>2026-03-18: 2 contributions</title><g class="tile" style="animation-delay:0.265s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(220 154)" data-date="2026-03-19" data-level="1" data-count="6"><title>2026-03-19: 6 contributions</title><g class="tile" style="animation-delay:0.280s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(220 170)" data-date="2026-03-20" data-level="1" data-count="4"><title>2026-03-20: 4 contributions</title><g class="tile" style="animation-delay:0.295s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(220 186)" data-date="2026-03-21" data-level="2" data-count="23"><title>2026-03-21: 23 contributions</title><g class="tile" style="animation-delay:0.310s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(234 90)" data-date="2026-03-22" data-level="1" data-count="4"><title>2026-03-22: 4 contributions</title><g class="tile" style="animation-delay:0.240s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(234 106)" data-date="2026-03-23" data-level="1" data-count="2"><title>2026-03-23: 2 contributions</title><g class="tile" style="animation-delay:0.255s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(234 122)" data-date="2026-03-24" data-level="1" data-count="1"><title>2026-03-24: 1 contribution</title><g class="tile" style="animation-delay:0.270s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(234 138)" data-date="2026-03-25" data-level="1" data-count="2"><title>2026-03-25: 2 contributions</title><g class="tile" style="animation-delay:0.285s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(234 154)" data-date="2026-03-26" data-level="1" data-count="10"><title>2026-03-26: 10 contributions</title><g class="tile" style="animation-delay:0.300s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(234 170)" data-date="2026-03-27" data-level="1" data-count="1"><title>2026-03-27: 1 contribution</title><g class="tile" style="animation-delay:0.315s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(234 186)" data-date="2026-03-28" data-level="1" data-count="3"><title>2026-03-28: 3 contributions</title><g class="tile" style="animation-delay:0.330s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(248 90)" data-date="2026-03-29" data-level="1" data-count="13"><title>2026-03-29: 13 contributions</title><g class="tile" style="animation-delay:0.260s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(248 106)" data-date="2026-03-30" data-level="1" data-count="1"><title>2026-03-30: 1 contribution</title><g class="tile" style="animation-delay:0.275s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(248 122)" data-date="2026-03-31" data-level="1" data-count="10"><title>2026-03-31: 10 contributions</title><g class="tile" style="animation-delay:0.290s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<text x="248" y="72" fill="#c3a7a9" font-size="13">Apr</text>
+<g transform="translate(248 138)" data-date="2026-04-01" data-level="1" data-count="8"><title>2026-04-01: 8 contributions</title><g class="tile" style="animation-delay:0.305s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(248 154)" data-date="2026-04-02" data-level="1" data-count="3"><title>2026-04-02: 3 contributions</title><g class="tile" style="animation-delay:0.320s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(248 170)" data-date="2026-04-03" data-level="1" data-count="2"><title>2026-04-03: 2 contributions</title><g class="tile" style="animation-delay:0.335s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(248 186)" data-date="2026-04-04" data-level="1" data-count="8"><title>2026-04-04: 8 contributions</title><g class="tile" style="animation-delay:0.350s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(262 90)" data-date="2026-04-05" data-level="1" data-count="8"><title>2026-04-05: 8 contributions</title><g class="tile" style="animation-delay:0.280s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(262 106)" data-date="2026-04-06" data-level="1" data-count="1"><title>2026-04-06: 1 contribution</title><g class="tile" style="animation-delay:0.295s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(262 122)" data-date="2026-04-07" data-level="1" data-count="2"><title>2026-04-07: 2 contributions</title><g class="tile" style="animation-delay:0.310s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(262 138)" data-date="2026-04-08" data-level="1" data-count="1"><title>2026-04-08: 1 contribution</title><g class="tile" style="animation-delay:0.325s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(262 154)" data-date="2026-04-09" data-level="2" data-count="18"><title>2026-04-09: 18 contributions</title><g class="tile" style="animation-delay:0.340s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(262 170)" data-date="2026-04-10" data-level="1" data-count="4"><title>2026-04-10: 4 contributions</title><g class="tile" style="animation-delay:0.355s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(262 186)" data-date="2026-04-11" data-level="1" data-count="1"><title>2026-04-11: 1 contribution</title><g class="tile" style="animation-delay:0.370s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(276 90)" data-date="2026-04-12" data-level="1" data-count="3"><title>2026-04-12: 3 contributions</title><g class="tile" style="animation-delay:0.300s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(276 106)" data-date="2026-04-13" data-level="1" data-count="3"><title>2026-04-13: 3 contributions</title><g class="tile" style="animation-delay:0.315s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(276 122)" data-date="2026-04-14" data-level="1" data-count="11"><title>2026-04-14: 11 contributions</title><g class="tile" style="animation-delay:0.330s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(276 138)" data-date="2026-04-15" data-level="2" data-count="19"><title>2026-04-15: 19 contributions</title><g class="tile" style="animation-delay:0.345s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(276 154)" data-date="2026-04-16" data-level="1" data-count="7"><title>2026-04-16: 7 contributions</title><g class="tile" style="animation-delay:0.360s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(276 170)" data-date="2026-04-17" data-level="1" data-count="2"><title>2026-04-17: 2 contributions</title><g class="tile" style="animation-delay:0.375s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(276 186)" data-date="2026-04-18" data-level="1" data-count="1"><title>2026-04-18: 1 contribution</title><g class="tile" style="animation-delay:0.390s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(290 90)" data-date="2026-04-19" data-level="1" data-count="1"><title>2026-04-19: 1 contribution</title><g class="tile" style="animation-delay:0.320s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(290 106)" data-date="2026-04-20" data-level="1" data-count="1"><title>2026-04-20: 1 contribution</title><g class="tile" style="animation-delay:0.335s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(290 122)" data-date="2026-04-21" data-level="1" data-count="3"><title>2026-04-21: 3 contributions</title><g class="tile" style="animation-delay:0.350s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(290 138)" data-date="2026-04-22" data-level="1" data-count="5"><title>2026-04-22: 5 contributions</title><g class="tile" style="animation-delay:0.365s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(290 154)" data-date="2026-04-23" data-level="1" data-count="2"><title>2026-04-23: 2 contributions</title><g class="tile" style="animation-delay:0.380s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(290 170)" data-date="2026-04-24" data-level="3" data-count="34"><title>2026-04-24: 34 contributions</title><g class="tile" style="animation-delay:0.395s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
+</g></g>
+<g transform="translate(290 186)" data-date="2026-04-25" data-level="1" data-count="8"><title>2026-04-25: 8 contributions</title><g class="tile" style="animation-delay:0.410s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(304 90)" data-date="2026-04-26" data-level="1" data-count="1"><title>2026-04-26: 1 contribution</title><g class="tile" style="animation-delay:0.340s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(304 106)" data-date="2026-04-27" data-level="1" data-count="1"><title>2026-04-27: 1 contribution</title><g class="tile" style="animation-delay:0.355s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(304 122)" data-date="2026-04-28" data-level="1" data-count="1"><title>2026-04-28: 1 contribution</title><g class="tile" style="animation-delay:0.370s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(304 138)" data-date="2026-04-29" data-level="1" data-count="3"><title>2026-04-29: 3 contributions</title><g class="tile" style="animation-delay:0.385s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(304 154)" data-date="2026-04-30" data-level="1" data-count="1"><title>2026-04-30: 1 contribution</title><g class="tile" style="animation-delay:0.400s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<text x="304" y="72" fill="#c3a7a9" font-size="13">May</text>
+<g transform="translate(304 170)" data-date="2026-05-01" data-level="1" data-count="1"><title>2026-05-01: 1 contribution</title><g class="tile" style="animation-delay:0.415s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(304 186)" data-date="2026-05-02" data-level="1" data-count="7"><title>2026-05-02: 7 contributions</title><g class="tile" style="animation-delay:0.430s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(318 90)" data-date="2026-05-03" data-level="2" data-count="21"><title>2026-05-03: 21 contributions</title><g class="tile" style="animation-delay:0.360s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(318 106)" data-date="2026-05-04" data-level="0" data-count="0"><title>2026-05-04: 0 contributions</title><g class="tile" style="animation-delay:0.375s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<g transform="translate(318 122)" data-date="2026-05-05" data-level="1" data-count="1"><title>2026-05-05: 1 contribution</title><g class="tile" style="animation-delay:0.390s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(318 138)" data-date="2026-05-06" data-level="1" data-count="3"><title>2026-05-06: 3 contributions</title><g class="tile" style="animation-delay:0.405s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(318 154)" data-date="2026-05-07" data-level="1" data-count="1"><title>2026-05-07: 1 contribution</title><g class="tile" style="animation-delay:0.420s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(318 170)" data-date="2026-05-08" data-level="1" data-count="1"><title>2026-05-08: 1 contribution</title><g class="tile" style="animation-delay:0.435s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(318 186)" data-date="2026-05-09" data-level="1" data-count="1"><title>2026-05-09: 1 contribution</title><g class="tile" style="animation-delay:0.450s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(332 90)" data-date="2026-05-10" data-level="1" data-count="2"><title>2026-05-10: 2 contributions</title><g class="tile" style="animation-delay:0.380s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(332 106)" data-date="2026-05-11" data-level="1" data-count="3"><title>2026-05-11: 3 contributions</title><g class="tile" style="animation-delay:0.395s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(332 122)" data-date="2026-05-12" data-level="2" data-count="28"><title>2026-05-12: 28 contributions</title><g class="tile" style="animation-delay:0.410s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(332 138)" data-date="2026-05-13" data-level="1" data-count="5"><title>2026-05-13: 5 contributions</title><g class="tile" style="animation-delay:0.425s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(332 154)" data-date="2026-05-14" data-level="1" data-count="9"><title>2026-05-14: 9 contributions</title><g class="tile" style="animation-delay:0.440s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(332 170)" data-date="2026-05-15" data-level="1" data-count="1"><title>2026-05-15: 1 contribution</title><g class="tile" style="animation-delay:0.455s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(332 186)" data-date="2026-05-16" data-level="0" data-count="0"><title>2026-05-16: 0 contributions</title><g class="tile" style="animation-delay:0.470s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<g transform="translate(346 90)" data-date="2026-05-17" data-level="1" data-count="2"><title>2026-05-17: 2 contributions</title><g class="tile" style="animation-delay:0.400s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(346 106)" data-date="2026-05-18" data-level="1" data-count="9"><title>2026-05-18: 9 contributions</title><g class="tile" style="animation-delay:0.415s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(346 122)" data-date="2026-05-19" data-level="1" data-count="15"><title>2026-05-19: 15 contributions</title><g class="tile" style="animation-delay:0.430s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(346 138)" data-date="2026-05-20" data-level="1" data-count="5"><title>2026-05-20: 5 contributions</title><g class="tile" style="animation-delay:0.445s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(346 154)" data-date="2026-05-21" data-level="1" data-count="7"><title>2026-05-21: 7 contributions</title><g class="tile" style="animation-delay:0.460s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(346 170)" data-date="2026-05-22" data-level="1" data-count="1"><title>2026-05-22: 1 contribution</title><g class="tile" style="animation-delay:0.475s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(346 186)" data-date="2026-05-23" data-level="1" data-count="1"><title>2026-05-23: 1 contribution</title><g class="tile" style="animation-delay:0.490s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(360 90)" data-date="2026-05-24" data-level="1" data-count="1"><title>2026-05-24: 1 contribution</title><g class="tile" style="animation-delay:0.420s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(360 106)" data-date="2026-05-25" data-level="1" data-count="1"><title>2026-05-25: 1 contribution</title><g class="tile" style="animation-delay:0.435s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(360 122)" data-date="2026-05-26" data-level="1" data-count="1"><title>2026-05-26: 1 contribution</title><g class="tile" style="animation-delay:0.450s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(360 138)" data-date="2026-05-27" data-level="1" data-count="1"><title>2026-05-27: 1 contribution</title><g class="tile" style="animation-delay:0.465s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(360 154)" data-date="2026-05-28" data-level="1" data-count="1"><title>2026-05-28: 1 contribution</title><g class="tile" style="animation-delay:0.480s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(360 170)" data-date="2026-05-29" data-level="1" data-count="1"><title>2026-05-29: 1 contribution</title><g class="tile" style="animation-delay:0.495s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(360 186)" data-date="2026-05-30" data-level="1" data-count="2"><title>2026-05-30: 2 contributions</title><g class="tile" style="animation-delay:0.510s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(374 90)" data-date="2026-05-31" data-level="1" data-count="11"><title>2026-05-31: 11 contributions</title><g class="tile" style="animation-delay:0.440s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<text x="374" y="72" fill="#c3a7a9" font-size="13">Jun</text>
+<g transform="translate(374 106)" data-date="2026-06-01" data-level="1" data-count="1"><title>2026-06-01: 1 contribution</title><g class="tile" style="animation-delay:0.455s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(374 122)" data-date="2026-06-02" data-level="1" data-count="6"><title>2026-06-02: 6 contributions</title><g class="tile" style="animation-delay:0.470s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(374 138)" data-date="2026-06-03" data-level="1" data-count="15"><title>2026-06-03: 15 contributions</title><g class="tile" style="animation-delay:0.485s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(374 154)" data-date="2026-06-04" data-level="1" data-count="1"><title>2026-06-04: 1 contribution</title><g class="tile" style="animation-delay:0.500s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(374 170)" data-date="2026-06-05" data-level="1" data-count="1"><title>2026-06-05: 1 contribution</title><g class="tile" style="animation-delay:0.515s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(374 186)" data-date="2026-06-06" data-level="1" data-count="2"><title>2026-06-06: 2 contributions</title><g class="tile" style="animation-delay:0.530s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(388 90)" data-date="2026-06-07" data-level="2" data-count="21"><title>2026-06-07: 21 contributions</title><g class="tile" style="animation-delay:0.460s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(388 106)" data-date="2026-06-08" data-level="3" data-count="38"><title>2026-06-08: 38 contributions</title><g class="tile" style="animation-delay:0.475s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
+</g></g>
+<g transform="translate(388 122)" data-date="2026-06-09" data-level="4" data-count="263"><title>2026-06-09: 263 contributions</title><g class="tile" style="animation-delay:0.490s"><rect width="12" height="12" rx="2" fill="#ff7079"/>
+</g></g>
+<g transform="translate(388 138)" data-date="2026-06-10" data-level="3" data-count="40"><title>2026-06-10: 40 contributions</title><g class="tile" style="animation-delay:0.505s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
+</g></g>
+<g transform="translate(388 154)" data-date="2026-06-11" data-level="1" data-count="16"><title>2026-06-11: 16 contributions</title><g class="tile" style="animation-delay:0.520s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(388 170)" data-date="2026-06-12" data-level="1" data-count="15"><title>2026-06-12: 15 contributions</title><g class="tile" style="animation-delay:0.535s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(388 186)" data-date="2026-06-13" data-level="1" data-count="4"><title>2026-06-13: 4 contributions</title><g class="tile" style="animation-delay:0.550s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(402 90)" data-date="2026-06-14" data-level="1" data-count="5"><title>2026-06-14: 5 contributions</title><g class="tile" style="animation-delay:0.480s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(402 106)" data-date="2026-06-15" data-level="3" data-count="44"><title>2026-06-15: 44 contributions</title><g class="tile" style="animation-delay:0.495s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
+</g></g>
+<g transform="translate(402 122)" data-date="2026-06-16" data-level="3" data-count="49"><title>2026-06-16: 49 contributions</title><g class="tile" style="animation-delay:0.510s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
+</g></g>
+<g transform="translate(402 138)" data-date="2026-06-17" data-level="2" data-count="28"><title>2026-06-17: 28 contributions</title><g class="tile" style="animation-delay:0.525s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(402 154)" data-date="2026-06-18" data-level="3" data-count="38"><title>2026-06-18: 38 contributions</title><g class="tile" style="animation-delay:0.540s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
+</g></g>
+<g transform="translate(402 170)" data-date="2026-06-19" data-level="1" data-count="12"><title>2026-06-19: 12 contributions</title><g class="tile" style="animation-delay:0.555s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(402 186)" data-date="2026-06-20" data-level="2" data-count="31"><title>2026-06-20: 31 contributions</title><g class="tile" style="animation-delay:0.570s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(416 90)" data-date="2026-06-21" data-level="2" data-count="18"><title>2026-06-21: 18 contributions</title><g class="tile" style="animation-delay:0.500s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(416 106)" data-date="2026-06-22" data-level="2" data-count="25"><title>2026-06-22: 25 contributions</title><g class="tile" style="animation-delay:0.515s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(416 122)" data-date="2026-06-23" data-level="2" data-count="33"><title>2026-06-23: 33 contributions</title><g class="tile" style="animation-delay:0.530s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(416 138)" data-date="2026-06-24" data-level="2" data-count="26"><title>2026-06-24: 26 contributions</title><g class="tile" style="animation-delay:0.545s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(416 154)" data-date="2026-06-25" data-level="2" data-count="25"><title>2026-06-25: 25 contributions</title><g class="tile" style="animation-delay:0.560s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(416 170)" data-date="2026-06-26" data-level="1" data-count="4"><title>2026-06-26: 4 contributions</title><g class="tile" style="animation-delay:0.575s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(416 186)" data-date="2026-06-27" data-level="1" data-count="1"><title>2026-06-27: 1 contribution</title><g class="tile" style="animation-delay:0.590s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(430 90)" data-date="2026-06-28" data-level="1" data-count="1"><title>2026-06-28: 1 contribution</title><g class="tile" style="animation-delay:0.520s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(430 106)" data-date="2026-06-29" data-level="1" data-count="2"><title>2026-06-29: 2 contributions</title><g class="tile" style="animation-delay:0.535s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(430 122)" data-date="2026-06-30" data-level="1" data-count="1"><title>2026-06-30: 1 contribution</title><g class="tile" style="animation-delay:0.550s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<text x="430" y="72" fill="#c3a7a9" font-size="13">Jul</text>
+<g transform="translate(430 138)" data-date="2026-07-01" data-level="1" data-count="1"><title>2026-07-01: 1 contribution</title><g class="tile" style="animation-delay:0.565s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(430 154)" data-date="2026-07-02" data-level="0" data-count="0"><title>2026-07-02: 0 contributions</title><g class="tile" style="animation-delay:0.580s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<g transform="translate(430 170)" data-date="2026-07-03" data-level="1" data-count="1"><title>2026-07-03: 1 contribution</title><g class="tile" style="animation-delay:0.595s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(430 186)" data-date="2026-07-04" data-level="3" data-count="35"><title>2026-07-04: 35 contributions</title><g class="tile" style="animation-delay:0.610s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
+</g></g>
+<g transform="translate(444 90)" data-date="2026-07-05" data-level="1" data-count="1"><title>2026-07-05: 1 contribution</title><g class="tile" style="animation-delay:0.540s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(444 106)" data-date="2026-07-06" data-level="1" data-count="1"><title>2026-07-06: 1 contribution</title><g class="tile" style="animation-delay:0.555s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(444 122)" data-date="2026-07-07" data-level="1" data-count="2"><title>2026-07-07: 2 contributions</title><g class="tile" style="animation-delay:0.570s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(444 138)" data-date="2026-07-08" data-level="1" data-count="1"><title>2026-07-08: 1 contribution</title><g class="tile" style="animation-delay:0.585s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(444 154)" data-date="2026-07-09" data-level="1" data-count="3"><title>2026-07-09: 3 contributions</title><g class="tile" style="animation-delay:0.600s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(444 170)" data-date="2026-07-10" data-level="1" data-count="1"><title>2026-07-10: 1 contribution</title><g class="tile" style="animation-delay:0.615s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(444 186)" data-date="2026-07-11" data-level="1" data-count="1"><title>2026-07-11: 1 contribution</title><g class="tile" style="animation-delay:0.630s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(458 90)" data-date="2026-07-12" data-level="1" data-count="4"><title>2026-07-12: 4 contributions</title><g class="tile" style="animation-delay:0.560s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(458 106)" data-date="2026-07-13" data-level="1" data-count="4"><title>2026-07-13: 4 contributions</title><g class="tile" style="animation-delay:0.575s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(458 122)" data-date="2026-07-14" data-level="1" data-count="2"><title>2026-07-14: 2 contributions</title><g class="tile" style="animation-delay:0.590s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(458 138)" data-date="2026-07-15" data-level="1" data-count="10"><title>2026-07-15: 10 contributions</title><g class="tile" style="animation-delay:0.605s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(458 154)" data-date="2026-07-16" data-level="1" data-count="10"><title>2026-07-16: 10 contributions</title><g class="tile" style="animation-delay:0.620s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(458 170)" data-date="2026-07-17" data-level="1" data-count="1"><title>2026-07-17: 1 contribution</title><g class="tile" style="animation-delay:0.635s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(458 186)" data-date="2026-07-18" data-level="1" data-count="2"><title>2026-07-18: 2 contributions</title><g class="tile" style="animation-delay:0.650s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(472 90)" data-date="2026-07-19" data-level="1" data-count="4"><title>2026-07-19: 4 contributions</title><g class="tile" style="animation-delay:0.580s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(472 106)" data-date="2026-07-20" data-level="1" data-count="2"><title>2026-07-20: 2 contributions</title><g class="tile" style="animation-delay:0.595s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(472 122)" data-date="2026-07-21" data-level="1" data-count="1"><title>2026-07-21: 1 contribution</title><g class="tile" style="animation-delay:0.610s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(472 138)" data-date="2026-07-22" data-level="1" data-count="1"><title>2026-07-22: 1 contribution</title><g class="tile" style="animation-delay:0.625s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(472 154)" data-date="2026-07-23" data-level="1" data-count="6"><title>2026-07-23: 6 contributions</title><g class="tile" style="animation-delay:0.640s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(472 170)" data-date="2026-07-24" data-level="1" data-count="13"><title>2026-07-24: 13 contributions</title><g class="tile" style="animation-delay:0.655s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(472 186)" data-date="2026-07-25" data-level="1" data-count="14"><title>2026-07-25: 14 contributions</title><g class="tile" style="animation-delay:0.670s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(486 90)" data-date="2026-07-26" data-level="2" data-count="26"><title>2026-07-26: 26 contributions</title><g class="tile" style="animation-delay:0.600s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(486 106)" data-date="2026-07-27" data-level="1" data-count="10"><title>2026-07-27: 10 contributions</title><g class="tile" style="animation-delay:0.615s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(486 122)" data-date="2026-07-28" data-level="4" data-count="67"><title>2026-07-28: 67 contributions</title><g class="tile" style="animation-delay:0.630s"><rect width="12" height="12" rx="2" fill="#ff7079"/>
+</g></g>
+<g transform="translate(486 138)" data-date="2026-07-29" data-level="1" data-count="3"><title>2026-07-29: 3 contributions</title><g class="tile" style="animation-delay:0.645s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(486 154)" data-date="2026-07-30" data-level="1" data-count="11"><title>2026-07-30: 11 contributions</title><g class="tile" style="animation-delay:0.660s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(486 170)" data-date="2026-07-31" data-level="1" data-count="1"><title>2026-07-31: 1 contribution</title><g class="tile" style="animation-delay:0.675s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<text x="486" y="72" fill="#c3a7a9" font-size="13">Aug</text>
+<g transform="translate(486 186)" data-date="2026-08-01" data-level="1" data-count="1"><title>2026-08-01: 1 contribution</title><g class="tile" style="animation-delay:0.690s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(500 90)" data-date="2026-08-02" data-level="0" data-count="0"><title>2026-08-02: 0 contributions</title><g class="tile" style="animation-delay:0.620s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<g transform="translate(500 106)" data-date="2026-08-03" data-level="1" data-count="1"><title>2026-08-03: 1 contribution</title><g class="tile" style="animation-delay:0.635s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(500 122)" data-date="2026-08-04" data-level="0" data-count="0"><title>2026-08-04: 0 contributions</title><g class="tile" style="animation-delay:0.650s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<g transform="translate(500 138)" data-date="2026-08-05" data-level="1" data-count="1"><title>2026-08-05: 1 contribution</title><g class="tile" style="animation-delay:0.665s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(500 154)" data-date="2026-08-06" data-level="1" data-count="1"><title>2026-08-06: 1 contribution</title><g class="tile" style="animation-delay:0.680s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(500 170)" data-date="2026-08-07" data-level="1" data-count="1"><title>2026-08-07: 1 contribution</title><g class="tile" style="animation-delay:0.695s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(500 186)" data-date="2026-08-08" data-level="1" data-count="1"><title>2026-08-08: 1 contribution</title><g class="tile" style="animation-delay:0.710s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(514 90)" data-date="2026-08-09" data-level="1" data-count="1"><title>2026-08-09: 1 contribution</title><g class="tile" style="animation-delay:0.640s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(514 106)" data-date="2026-08-10" data-level="1" data-count="1"><title>2026-08-10: 1 contribution</title><g class="tile" style="animation-delay:0.655s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(514 122)" data-date="2026-08-11" data-level="1" data-count="1"><title>2026-08-11: 1 contribution</title><g class="tile" style="animation-delay:0.670s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(514 138)" data-date="2026-08-12" data-level="1" data-count="1"><title>2026-08-12: 1 contribution</title><g class="tile" style="animation-delay:0.685s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(514 154)" data-date="2026-08-13" data-level="1" data-count="1"><title>2026-08-13: 1 contribution</title><g class="tile" style="animation-delay:0.700s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(514 170)" data-date="2026-08-14" data-level="0" data-count="0"><title>2026-08-14: 0 contributions</title><g class="tile" style="animation-delay:0.715s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<g transform="translate(514 186)" data-date="2026-08-15" data-level="1" data-count="1"><title>2026-08-15: 1 contribution</title><g class="tile" style="animation-delay:0.730s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(528 90)" data-date="2026-08-16" data-level="1" data-count="1"><title>2026-08-16: 1 contribution</title><g class="tile" style="animation-delay:0.660s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(528 106)" data-date="2026-08-17" data-level="0" data-count="0"><title>2026-08-17: 0 contributions</title><g class="tile" style="animation-delay:0.675s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<g transform="translate(528 122)" data-date="2026-08-18" data-level="1" data-count="2"><title>2026-08-18: 2 contributions</title><g class="tile" style="animation-delay:0.690s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(528 138)" data-date="2026-08-19" data-level="1" data-count="14"><title>2026-08-19: 14 contributions</title><g class="tile" style="animation-delay:0.705s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(528 154)" data-date="2026-08-20" data-level="1" data-count="3"><title>2026-08-20: 3 contributions</title><g class="tile" style="animation-delay:0.720s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(528 170)" data-date="2026-08-21" data-level="1" data-count="16"><title>2026-08-21: 16 contributions</title><g class="tile" style="animation-delay:0.735s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(528 186)" data-date="2026-08-22" data-level="1" data-count="9"><title>2026-08-22: 9 contributions</title><g class="tile" style="animation-delay:0.750s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(542 90)" data-date="2026-08-23" data-level="2" data-count="22"><title>2026-08-23: 22 contributions</title><g class="tile" style="animation-delay:0.680s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(542 106)" data-date="2026-08-24" data-level="1" data-count="8"><title>2026-08-24: 8 contributions</title><g class="tile" style="animation-delay:0.695s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(542 122)" data-date="2026-08-25" data-level="1" data-count="10"><title>2026-08-25: 10 contributions</title><g class="tile" style="animation-delay:0.710s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(542 138)" data-date="2026-08-26" data-level="1" data-count="9"><title>2026-08-26: 9 contributions</title><g class="tile" style="animation-delay:0.725s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(542 154)" data-date="2026-08-27" data-level="2" data-count="21"><title>2026-08-27: 21 contributions</title><g class="tile" style="animation-delay:0.740s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(542 170)" data-date="2026-08-28" data-level="1" data-count="1"><title>2026-08-28: 1 contribution</title><g class="tile" style="animation-delay:0.755s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(542 186)" data-date="2026-08-29" data-level="1" data-count="1"><title>2026-08-29: 1 contribution</title><g class="tile" style="animation-delay:0.770s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(556 90)" data-date="2026-08-30" data-level="1" data-count="3"><title>2026-08-30: 3 contributions</title><g class="tile" style="animation-delay:0.700s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(556 106)" data-date="2026-08-31" data-level="1" data-count="1"><title>2026-08-31: 1 contribution</title><g class="tile" style="animation-delay:0.715s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<text x="556" y="72" fill="#c3a7a9" font-size="13">Sep</text>
+<g transform="translate(556 122)" data-date="2026-09-01" data-level="1" data-count="1"><title>2026-09-01: 1 contribution</title><g class="tile" style="animation-delay:0.730s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(556 138)" data-date="2026-09-02" data-level="1" data-count="1"><title>2026-09-02: 1 contribution</title><g class="tile" style="animation-delay:0.745s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(556 154)" data-date="2026-09-03" data-level="0" data-count="0"><title>2026-09-03: 0 contributions</title><g class="tile" style="animation-delay:0.760s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<g transform="translate(556 170)" data-date="2026-09-04" data-level="1" data-count="1"><title>2026-09-04: 1 contribution</title><g class="tile" style="animation-delay:0.775s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(556 186)" data-date="2026-09-05" data-level="1" data-count="1"><title>2026-09-05: 1 contribution</title><g class="tile" style="animation-delay:0.790s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(570 90)" data-date="2026-09-06" data-level="1" data-count="4"><title>2026-09-06: 4 contributions</title><g class="tile" style="animation-delay:0.720s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(570 106)" data-date="2026-09-07" data-level="1" data-count="3"><title>2026-09-07: 3 contributions</title><g class="tile" style="animation-delay:0.735s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(570 122)" data-date="2026-09-08" data-level="1" data-count="5"><title>2026-09-08: 5 contributions</title><g class="tile" style="animation-delay:0.750s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(570 138)" data-date="2026-09-09" data-level="1" data-count="8"><title>2026-09-09: 8 contributions</title><g class="tile" style="animation-delay:0.765s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(570 154)" data-date="2026-09-10" data-level="1" data-count="3"><title>2026-09-10: 3 contributions</title><g class="tile" style="animation-delay:0.780s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(570 170)" data-date="2026-09-11" data-level="1" data-count="3"><title>2026-09-11: 3 contributions</title><g class="tile" style="animation-delay:0.795s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(570 186)" data-date="2026-09-12" data-level="0" data-count="0"><title>2026-09-12: 0 contributions</title><g class="tile" style="animation-delay:0.810s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<g transform="translate(584 90)" data-date="2026-09-13" data-level="1" data-count="1"><title>2026-09-13: 1 contribution</title><g class="tile" style="animation-delay:0.740s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(584 106)" data-date="2026-09-14" data-level="1" data-count="4"><title>2026-09-14: 4 contributions</title><g class="tile" style="animation-delay:0.755s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(584 122)" data-date="2026-09-15" data-level="1" data-count="2"><title>2026-09-15: 2 contributions</title><g class="tile" style="animation-delay:0.770s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(584 138)" data-date="2026-09-16" data-level="1" data-count="1"><title>2026-09-16: 1 contribution</title><g class="tile" style="animation-delay:0.785s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(584 154)" data-date="2026-09-17" data-level="1" data-count="1"><title>2026-09-17: 1 contribution</title><g class="tile" style="animation-delay:0.800s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(584 170)" data-date="2026-09-18" data-level="0" data-count="0"><title>2026-09-18: 0 contributions</title><g class="tile" style="animation-delay:0.815s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<g transform="translate(584 186)" data-date="2026-09-19" data-level="1" data-count="1"><title>2026-09-19: 1 contribution</title><g class="tile" style="animation-delay:0.830s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(598 90)" data-date="2026-09-20" data-level="1" data-count="6"><title>2026-09-20: 6 contributions</title><g class="tile" style="animation-delay:0.760s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(598 106)" data-date="2026-09-21" data-level="1" data-count="1"><title>2026-09-21: 1 contribution</title><g class="tile" style="animation-delay:0.775s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(598 122)" data-date="2026-09-22" data-level="1" data-count="1"><title>2026-09-22: 1 contribution</title><g class="tile" style="animation-delay:0.790s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(598 138)" data-date="2026-09-23" data-level="1" data-count="1"><title>2026-09-23: 1 contribution</title><g class="tile" style="animation-delay:0.805s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(598 154)" data-date="2026-09-24" data-level="1" data-count="1"><title>2026-09-24: 1 contribution</title><g class="tile" style="animation-delay:0.820s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(598 170)" data-date="2026-09-25" data-level="1" data-count="1"><title>2026-09-25: 1 contribution</title><g class="tile" style="animation-delay:0.835s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(598 186)" data-date="2026-09-26" data-level="1" data-count="1"><title>2026-09-26: 1 contribution</title><g class="tile" style="animation-delay:0.850s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(612 90)" data-date="2026-09-27" data-level="1" data-count="1"><title>2026-09-27: 1 contribution</title><g class="tile" style="animation-delay:0.780s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(612 106)" data-date="2026-09-28" data-level="1" data-count="3"><title>2026-09-28: 3 contributions</title><g class="tile" style="animation-delay:0.795s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(612 122)" data-date="2026-09-29" data-level="1" data-count="1"><title>2026-09-29: 1 contribution</title><g class="tile" style="animation-delay:0.810s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(612 138)" data-date="2026-09-30" data-level="0" data-count="0"><title>2026-09-30: 0 contributions</title><g class="tile" style="animation-delay:0.825s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<text x="612" y="72" fill="#c3a7a9" font-size="13">Oct</text>
+<g transform="translate(612 154)" data-date="2026-10-01" data-level="1" data-count="1"><title>2026-10-01: 1 contribution</title><g class="tile" style="animation-delay:0.840s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(612 170)" data-date="2026-10-02" data-level="1" data-count="5"><title>2026-10-02: 5 contributions</title><g class="tile" style="animation-delay:0.855s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(612 186)" data-date="2026-10-03" data-level="1" data-count="1"><title>2026-10-03: 1 contribution</title><g class="tile" style="animation-delay:0.870s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(626 90)" data-date="2026-10-04" data-level="1" data-count="1"><title>2026-10-04: 1 contribution</title><g class="tile" style="animation-delay:0.800s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(626 106)" data-date="2026-10-05" data-level="1" data-count="1"><title>2026-10-05: 1 contribution</title><g class="tile" style="animation-delay:0.815s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(626 122)" data-date="2026-10-06" data-level="0" data-count="0"><title>2026-10-06: 0 contributions</title><g class="tile" style="animation-delay:0.830s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<g transform="translate(626 138)" data-date="2026-10-07" data-level="1" data-count="8"><title>2026-10-07: 8 contributions</title><g class="tile" style="animation-delay:0.845s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(626 154)" data-date="2026-10-08" data-level="0" data-count="0"><title>2026-10-08: 0 contributions</title><g class="tile" style="animation-delay:0.860s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<g transform="translate(626 170)" data-date="2026-10-09" data-level="1" data-count="2"><title>2026-10-09: 2 contributions</title><g class="tile" style="animation-delay:0.875s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(626 186)" data-date="2026-10-10" data-level="1" data-count="1"><title>2026-10-10: 1 contribution</title><g class="tile" style="animation-delay:0.890s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(640 90)" data-date="2026-10-11" data-level="1" data-count="1"><title>2026-10-11: 1 contribution</title><g class="tile" style="animation-delay:0.820s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(640 106)" data-date="2026-10-12" data-level="1" data-count="1"><title>2026-10-12: 1 contribution</title><g class="tile" style="animation-delay:0.835s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(640 122)" data-date="2026-10-13" data-level="1" data-count="6"><title>2026-10-13: 6 contributions</title><g class="tile" style="animation-delay:0.850s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(640 138)" data-date="2026-10-14" data-level="1" data-count="1"><title>2026-10-14: 1 contribution</title><g class="tile" style="animation-delay:0.865s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(640 154)" data-date="2026-10-15" data-level="1" data-count="8"><title>2026-10-15: 8 contributions</title><g class="tile" style="animation-delay:0.880s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(640 170)" data-date="2026-10-16" data-level="1" data-count="3"><title>2026-10-16: 3 contributions</title><g class="tile" style="animation-delay:0.895s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(640 186)" data-date="2026-10-17" data-level="2" data-count="25"><title>2026-10-17: 25 contributions</title><g class="tile" style="animation-delay:0.910s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(654 90)" data-date="2026-10-18" data-level="1" data-count="1"><title>2026-10-18: 1 contribution</title><g class="tile" style="animation-delay:0.840s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(654 106)" data-date="2026-10-19" data-level="1" data-count="2"><title>2026-10-19: 2 contributions</title><g class="tile" style="animation-delay:0.855s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(654 122)" data-date="2026-10-20" data-level="1" data-count="9"><title>2026-10-20: 9 contributions</title><g class="tile" style="animation-delay:0.870s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(654 138)" data-date="2026-10-21" data-level="1" data-count="1"><title>2026-10-21: 1 contribution</title><g class="tile" style="animation-delay:0.885s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(654 154)" data-date="2026-10-22" data-level="1" data-count="3"><title>2026-10-22: 3 contributions</title><g class="tile" style="animation-delay:0.900s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(654 170)" data-date="2026-10-23" data-level="1" data-count="4"><title>2026-10-23: 4 contributions</title><g class="tile" style="animation-delay:0.915s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(654 186)" data-date="2026-10-24" data-level="1" data-count="11"><title>2026-10-24: 11 contributions</title><g class="tile" style="animation-delay:0.930s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(668 90)" data-date="2026-10-25" data-level="1" data-count="15"><title>2026-10-25: 15 contributions</title><g class="tile" style="animation-delay:0.860s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(668 106)" data-date="2026-10-26" data-level="1" data-count="14"><title>2026-10-26: 14 contributions</title><g class="tile" style="animation-delay:0.875s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(668 122)" data-date="2026-10-27" data-level="1" data-count="6"><title>2026-10-27: 6 contributions</title><g class="tile" style="animation-delay:0.890s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(668 138)" data-date="2026-10-28" data-level="3" data-count="37"><title>2026-10-28: 37 contributions</title><g class="tile" style="animation-delay:0.905s"><rect width="12" height="12" rx="2" fill="#ea3349"/>
+</g></g>
+<g transform="translate(668 154)" data-date="2026-10-29" data-level="2" data-count="18"><title>2026-10-29: 18 contributions</title><g class="tile" style="animation-delay:0.920s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(668 170)" data-date="2026-10-30" data-level="1" data-count="2"><title>2026-10-30: 2 contributions</title><g class="tile" style="animation-delay:0.935s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(668 186)" data-date="2026-10-31" data-level="1" data-count="1"><title>2026-10-31: 1 contribution</title><g class="tile" style="animation-delay:0.950s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<text x="682" y="72" fill="#c3a7a9" font-size="13">Nov</text>
+<g transform="translate(682 90)" data-date="2026-11-01" data-level="1" data-count="1"><title>2026-11-01: 1 contribution</title><g class="tile" style="animation-delay:0.880s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(682 106)" data-date="2026-11-02" data-level="1" data-count="1"><title>2026-11-02: 1 contribution</title><g class="tile" style="animation-delay:0.895s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(682 122)" data-date="2026-11-03" data-level="1" data-count="9"><title>2026-11-03: 9 contributions</title><g class="tile" style="animation-delay:0.910s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(682 138)" data-date="2026-11-04" data-level="1" data-count="1"><title>2026-11-04: 1 contribution</title><g class="tile" style="animation-delay:0.925s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(682 154)" data-date="2026-11-05" data-level="1" data-count="2"><title>2026-11-05: 2 contributions</title><g class="tile" style="animation-delay:0.940s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(682 170)" data-date="2026-11-06" data-level="1" data-count="2"><title>2026-11-06: 2 contributions</title><g class="tile" style="animation-delay:0.955s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(682 186)" data-date="2026-11-07" data-level="1" data-count="1"><title>2026-11-07: 1 contribution</title><g class="tile" style="animation-delay:0.970s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(696 90)" data-date="2026-11-08" data-level="1" data-count="1"><title>2026-11-08: 1 contribution</title><g class="tile" style="animation-delay:0.900s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(696 106)" data-date="2026-11-09" data-level="1" data-count="9"><title>2026-11-09: 9 contributions</title><g class="tile" style="animation-delay:0.915s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(696 122)" data-date="2026-11-10" data-level="1" data-count="11"><title>2026-11-10: 11 contributions</title><g class="tile" style="animation-delay:0.930s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(696 138)" data-date="2026-11-11" data-level="1" data-count="2"><title>2026-11-11: 2 contributions</title><g class="tile" style="animation-delay:0.945s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(696 154)" data-date="2026-11-12" data-level="1" data-count="1"><title>2026-11-12: 1 contribution</title><g class="tile" style="animation-delay:0.960s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(696 170)" data-date="2026-11-13" data-level="1" data-count="1"><title>2026-11-13: 1 contribution</title><g class="tile" style="animation-delay:0.975s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(696 186)" data-date="2026-11-14" data-level="1" data-count="1"><title>2026-11-14: 1 contribution</title><g class="tile" style="animation-delay:0.990s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(710 90)" data-date="2026-11-15" data-level="1" data-count="11"><title>2026-11-15: 11 contributions</title><g class="tile" style="animation-delay:0.920s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(710 106)" data-date="2026-11-16" data-level="1" data-count="6"><title>2026-11-16: 6 contributions</title><g class="tile" style="animation-delay:0.935s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(710 122)" data-date="2026-11-17" data-level="2" data-count="21"><title>2026-11-17: 21 contributions</title><g class="tile" style="animation-delay:0.950s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(710 138)" data-date="2026-11-18" data-level="1" data-count="1"><title>2026-11-18: 1 contribution</title><g class="tile" style="animation-delay:0.965s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(710 154)" data-date="2026-11-19" data-level="1" data-count="1"><title>2026-11-19: 1 contribution</title><g class="tile" style="animation-delay:0.980s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(710 170)" data-date="2026-11-20" data-level="1" data-count="1"><title>2026-11-20: 1 contribution</title><g class="tile" style="animation-delay:0.995s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(710 186)" data-date="2026-11-21" data-level="1" data-count="8"><title>2026-11-21: 8 contributions</title><g class="tile" style="animation-delay:1.010s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(724 90)" data-date="2026-11-22" data-level="1" data-count="1"><title>2026-11-22: 1 contribution</title><g class="tile" style="animation-delay:0.940s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(724 106)" data-date="2026-11-23" data-level="1" data-count="1"><title>2026-11-23: 1 contribution</title><g class="tile" style="animation-delay:0.955s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(724 122)" data-date="2026-11-24" data-level="1" data-count="1"><title>2026-11-24: 1 contribution</title><g class="tile" style="animation-delay:0.970s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(724 138)" data-date="2026-11-25" data-level="1" data-count="1"><title>2026-11-25: 1 contribution</title><g class="tile" style="animation-delay:0.985s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(724 154)" data-date="2026-11-26" data-level="1" data-count="3"><title>2026-11-26: 3 contributions</title><g class="tile" style="animation-delay:1.000s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(724 170)" data-date="2026-11-27" data-level="1" data-count="2"><title>2026-11-27: 2 contributions</title><g class="tile" style="animation-delay:1.015s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(724 186)" data-date="2026-11-28" data-level="1" data-count="5"><title>2026-11-28: 5 contributions</title><g class="tile" style="animation-delay:1.030s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(738 90)" data-date="2026-11-29" data-level="1" data-count="1"><title>2026-11-29: 1 contribution</title><g class="tile" style="animation-delay:0.960s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(738 106)" data-date="2026-11-30" data-level="1" data-count="2"><title>2026-11-30: 2 contributions</title><g class="tile" style="animation-delay:0.975s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<text x="738" y="72" fill="#c3a7a9" font-size="13">Dec</text>
+<g transform="translate(738 122)" data-date="2026-12-01" data-level="1" data-count="1"><title>2026-12-01: 1 contribution</title><g class="tile" style="animation-delay:0.990s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(738 138)" data-date="2026-12-02" data-level="4" data-count="172"><title>2026-12-02: 172 contributions</title><g class="tile" style="animation-delay:1.005s"><rect width="12" height="12" rx="2" fill="#ff7079"/>
+</g></g>
+<g transform="translate(738 154)" data-date="2026-12-03" data-level="4" data-count="155"><title>2026-12-03: 155 contributions</title><g class="tile" style="animation-delay:1.020s"><rect width="12" height="12" rx="2" fill="#ff7079"/>
+</g></g>
+<g transform="translate(738 170)" data-date="2026-12-04" data-level="1" data-count="1"><title>2026-12-04: 1 contribution</title><g class="tile" style="animation-delay:1.035s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(738 186)" data-date="2026-12-05" data-level="1" data-count="4"><title>2026-12-05: 4 contributions</title><g class="tile" style="animation-delay:1.050s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(752 90)" data-date="2026-12-06" data-level="0" data-count="0"><title>2026-12-06: 0 contributions</title><g class="tile" style="animation-delay:0.980s"><rect width="12" height="12" rx="2" fill="#321219"/>
+</g></g>
+<g transform="translate(752 106)" data-date="2026-12-07" data-level="1" data-count="1"><title>2026-12-07: 1 contribution</title><g class="tile" style="animation-delay:0.995s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(752 122)" data-date="2026-12-08" data-level="2" data-count="19"><title>2026-12-08: 19 contributions</title><g class="tile" style="animation-delay:1.010s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(752 138)" data-date="2026-12-09" data-level="1" data-count="3"><title>2026-12-09: 3 contributions</title><g class="tile" style="animation-delay:1.025s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(752 154)" data-date="2026-12-10" data-level="1" data-count="9"><title>2026-12-10: 9 contributions</title><g class="tile" style="animation-delay:1.040s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(752 170)" data-date="2026-12-11" data-level="1" data-count="1"><title>2026-12-11: 1 contribution</title><g class="tile" style="animation-delay:1.055s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(752 186)" data-date="2026-12-12" data-level="1" data-count="6"><title>2026-12-12: 6 contributions</title><g class="tile" style="animation-delay:1.070s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(766 90)" data-date="2026-12-13" data-level="1" data-count="2"><title>2026-12-13: 2 contributions</title><g class="tile" style="animation-delay:1.000s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(766 106)" data-date="2026-12-14" data-level="1" data-count="2"><title>2026-12-14: 2 contributions</title><g class="tile" style="animation-delay:1.015s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(766 122)" data-date="2026-12-15" data-level="1" data-count="10"><title>2026-12-15: 10 contributions</title><g class="tile" style="animation-delay:1.030s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(766 138)" data-date="2026-12-16" data-level="1" data-count="1"><title>2026-12-16: 1 contribution</title><g class="tile" style="animation-delay:1.045s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(766 154)" data-date="2026-12-17" data-level="1" data-count="1"><title>2026-12-17: 1 contribution</title><g class="tile" style="animation-delay:1.060s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(766 170)" data-date="2026-12-18" data-level="1" data-count="4"><title>2026-12-18: 4 contributions</title><g class="tile" style="animation-delay:1.075s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(766 186)" data-date="2026-12-19" data-level="1" data-count="1"><title>2026-12-19: 1 contribution</title><g class="tile" style="animation-delay:1.090s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(780 90)" data-date="2026-12-20" data-level="1" data-count="7"><title>2026-12-20: 7 contributions</title><g class="tile" style="animation-delay:1.020s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(780 106)" data-date="2026-12-21" data-level="1" data-count="13"><title>2026-12-21: 13 contributions</title><g class="tile" style="animation-delay:1.035s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(780 122)" data-date="2026-12-22" data-level="2" data-count="20"><title>2026-12-22: 20 contributions</title><g class="tile" style="animation-delay:1.050s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(780 138)" data-date="2026-12-23" data-level="1" data-count="9"><title>2026-12-23: 9 contributions</title><g class="tile" style="animation-delay:1.065s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(780 154)" data-date="2026-12-24" data-level="1" data-count="5"><title>2026-12-24: 5 contributions</title><g class="tile" style="animation-delay:1.080s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(780 170)" data-date="2026-12-25" data-level="1" data-count="14"><title>2026-12-25: 14 contributions</title><g class="tile" style="animation-delay:1.095s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(780 186)" data-date="2026-12-26" data-level="2" data-count="18"><title>2026-12-26: 18 contributions</title><g class="tile" style="animation-delay:1.110s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<g transform="translate(794 90)" data-date="2026-12-27" data-level="1" data-count="6"><title>2026-12-27: 6 contributions</title><g class="tile" style="animation-delay:1.040s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(794 106)" data-date="2026-12-28" data-level="1" data-count="12"><title>2026-12-28: 12 contributions</title><g class="tile" style="animation-delay:1.055s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(794 122)" data-date="2026-12-29" data-level="1" data-count="2"><title>2026-12-29: 2 contributions</title><g class="tile" style="animation-delay:1.070s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(794 138)" data-date="2026-12-30" data-level="1" data-count="5"><title>2026-12-30: 5 contributions</title><g class="tile" style="animation-delay:1.085s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(794 154)" data-date="2026-12-31" data-level="1" data-count="4"><title>2026-12-31: 4 contributions</title><g class="tile" style="animation-delay:1.100s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<text x="794" y="72" fill="#c3a7a9" font-size="13">Jan</text>
+<g transform="translate(794 170)" data-date="2027-01-01" data-level="1" data-count="12"><title>2027-01-01: 12 contributions</title><g class="tile" style="animation-delay:1.115s"><rect width="12" height="12" rx="2" fill="#711927"/>
+</g></g>
+<g transform="translate(794 186)" data-date="2027-01-02" data-level="2" data-count="30"><title>2027-01-02: 30 contributions</title><g class="tile" style="animation-delay:1.130s"><rect width="12" height="12" rx="2" fill="#b42337"/>
+</g></g>
+<text x="34" y="116" fill="#c3a7a9" font-size="12">Mon</text>
+<text x="34" y="148" fill="#c3a7a9" font-size="12">Wed</text>
+<text x="34" y="180" fill="#c3a7a9" font-size="12">Fri</text>
+<text x="66" y="223" font-size="13" fill="#c3a7a9">Outlined days mark the longest streak</text></g></g></svg>

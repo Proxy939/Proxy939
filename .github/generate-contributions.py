@@ -88,7 +88,7 @@ if longest:
 month = None
 label_week = -4
 longest = set(longest)
-for day, (level, _) in days.items():
+for day, (level, key) in days.items():
     week, row = divmod((day - start).days, 7)
     x, y = 66 + week * 14, 90 + row * 16
     if day.day <= 7 and month != day.month and week - label_week >= 4:
@@ -96,19 +96,22 @@ for day, (level, _) in days.items():
         month = day.month
         label_week = week
     delay = week * .020 + row * .015
-    svg.append(f'<g transform="translate({x} {y})">')
+    count = calendar.counts[key]
     svg.append(
-        f'<rect class="tile" width="12" height="12" rx="2" fill="{colors[level]}" '
-        f'style="animation-delay:{delay:.3f}s"/>'
+        f'<g transform="translate({x} {y})" data-date="{day.isoformat()}" '
+        f'data-level="{level}" data-count="{count}">'
+        f'<title>{day.isoformat()}: {count:,} contribution{"s" if count != 1 else ""}</title>'
+        f'<g class="tile" style="animation-delay:{delay:.3f}s">'
+        f'<rect width="12" height="12" rx="2" fill="{colors[level]}"/>'
     )
     if day in longest:
         svg.append(
-            f'<rect class="highlight" width="12" height="12" rx="2" fill="#ff6571" '
-            f'stroke="#ffd1d2" stroke-width=".85" style="animation-delay:{delay:.3f}s"/>'
+            f'<rect class="highlight" x=".5" y=".5" width="11" height="11" rx="1.5" fill="none" '
+            f'stroke="#ffd1d2" stroke-width=".75" style="animation-delay:{delay:.3f}s"/>'
         )
-    svg.append("</g>")
+    svg.append("</g></g>")
 
 for row, label in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
     svg.append(f'<text x="34" y="{100 + row * 16}" fill="#c3a7a9" font-size="12">{label}</text>')
-svg.append('<text x="66" y="223" font-size="13" fill="#c3a7a9">The moving highlight marks the longest streak</text></g></svg>')
-write_panel("contributions", "\n".join(svg) + "\n")
+svg.append('<text x="66" y="223" font-size="13" fill="#c3a7a9">Outlined days mark the longest streak</text></g></svg>')
+write_panel("contribution-calendar", "\n".join(svg) + "\n")
